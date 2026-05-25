@@ -1,0 +1,335 @@
+{
+  "title": "CATALÀ - UNITAT 2: ELS NOMS I ADJECTIUS",
+  "items": [
+    {
+      "question": "Quina és la definició gramatical de nom o substantiu segons el text?",
+      "options": [
+        "El mot que indica exclusivament qualitats de les coses.",
+        "El mot que designa persones, animals, coses i idees.",
+        "La paraula que serveix per a expressar accions en el temps.",
+        "L'element que determina el gènere dels adjectius."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El text defineix el nom o substantiu com el mot que designa persones, animals, coses i idees. (Fuente: Página 3, Sección: 1. Els noms)"
+    },
+    {
+      "question": "Com es defineix el gènere des d'un punt de vista morfològic?",
+      "options": [
+        "És la categoria que marca els noms i adjectius com a masculins, femenins o neutres.",
+        "És el tret que determina si una paraula és singular o plural.",
+        "És la qualitat que indica si un objecte és animat o inanimat.",
+        "És la norma que obliga a posar l'adjectiu davant del nom."
+      ],
+      "correctAnswer": 0,
+      "explanation": "El gènere es defineix com la categoria morfològica que marca noms, adjectius i pronoms com a masculins, femenins o neutres. (Fuente: Página 4, Sección: Has de saber...)"
+    },
+    {
+      "question": "Quin d'aquests noms té gènere masculí en català, a diferència de l'espanyol?",
+      "options": [
+        "Planeta",
+        "Lluna",
+        "Senyal",
+        "Sol"
+      ],
+      "correctAnswer": 2,
+      "explanation": "El text indica que 'senyal' és masculí en català, mentre que en espanyol és femení. (Fuente: Página 4, Sección: 1. 1. El gènere i el nombre dels noms)"
+    },
+    {
+      "question": "Què implica el canvi de nombre (singular a plural) en un substantiu?",
+      "options": [
+        "Un canvi de significat que fa referència a la quantitat d'entitats.",
+        "Un canvi purament estètic sense variació de significat.",
+        "L'obligació de canviar el gènere de la paraula.",
+        "L'eliminació de l'article que acompanya el nom."
+      ],
+      "correctAnswer": 0,
+      "explanation": "El nombre no és arbitrari; el pas de singular a plural comporta un canvi de significat en referir-se a més d'una entitat. (Fuente: Página 4, Sección: 1. 1. El gènere i el nombre dels noms)"
+    },
+    {
+      "question": "En els noms de persones i animals, quina és generalment la forma més breu?",
+      "options": [
+        "La forma del femení.",
+        "La forma del plural.",
+        "La forma del masculí.",
+        "La forma de l'adjectiu."
+      ],
+      "correctAnswer": 2,
+      "explanation": "En noms d'éssers animats, la forma del masculí sol ser la més breu. (Fuente: Página 5, Sección: 1. 2. La flexió de gènere dels noms)"
+    },
+    {
+      "question": "Quina terminació solen tenir els noms que mantenen la mateixa forma per al masculí i el femení?",
+      "options": [
+        "-ista i -aire",
+        "-t i -da",
+        "-e i -a",
+        "-í i -na"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Els noms que acaben en -ista i -aire solen tenir la mateixa forma per a ambdós gèneres. (Fuente: Página 5, Sección: 1. 2. La flexió de gènere dels noms)"
+    },
+    {
+      "question": "Quin és el femení del nom masculí 'cosí'?",
+      "options": [
+        "Cosia",
+        "Cosina",
+        "Cosidura",
+        "Cosin"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Els noms acabats en vocal accentuada com 'cosí' fan el femení en '-na' (cosina). (Fuente: Página 5, Sección: 1. 2. La flexió de gènere dels noms)"
+    },
+    {
+      "question": "Com formen el plural la majoria de noms masculins?",
+      "options": [
+        "Canviant la vocal final per -es.",
+        "Afegint -ns en tots els casos.",
+        "Afegint una -s a la forma singular.",
+        "Duplicant la darrera consonant."
+      ],
+      "correctAnswer": 2,
+      "explanation": "La majoria de noms masculins fan el plural afegint -s a la forma singular. (Fuente: Página 6, Sección: 1. 3. La flexió de nombre dels noms)"
+    },
+    {
+      "question": "Quin és el plural de 'germà' segons les regles de vocal tònica?",
+      "options": [
+        "Germàs",
+        "Germans",
+        "Germanes",
+        "Germàns"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Si el singular acaba en vocal tònica, molts masculins afegeixen -ns per formar el plural. (Fuente: Página 6, Sección: 1. 3. La flexió de nombre dels noms)"
+    },
+    {
+      "question": "Com formen el plural els noms masculins acabats en -s, -x o -ç?",
+      "options": [
+        "Afegint -os.",
+        "Afegint només -s.",
+        "Són invariables.",
+        "Canviant la darrera lletra per -ns."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Els noms masculins acabats en -s, -x, -ç afegeixen -os per formar el plural (ex: pisos, peixos, braços). (Fuente: Página 6, Sección: 1. 3. La flexió de nombre dels noms)"
+    },
+    {
+      "question": "Quina particularitat tenen els noms 'disc', 'text' o 'test' en fer el plural?",
+      "options": [
+        "Només poden acabar en -os.",
+        "Són invariables en nombre.",
+        "Poden fer el plural tant amb -s com amb -os.",
+        "Canvien la consonant final per una -n."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Els noms acabats en -sc, -xt, -st poden fer el plural amb -s o amb -os. (Fuente: Página 7, Sección: 1. 3. La flexió de nombre dels noms)"
+    },
+    {
+      "question": "Com es forma el plural de la paraula 'gos'?",
+      "options": [
+        "Gosos",
+        "Goses",
+        "Gossos",
+        "Gosns"
+      ],
+      "correctAnswer": 2,
+      "explanation": "En afegir -os a 'gos', es produeix un canvi ortogràfic a -ssos (gossos). (Fuente: Página 7, Sección: 1. 3. La flexió de nombre dels noms)"
+    },
+    {
+      "question": "Quin és el plural de noms masculins acabats en -a com 'dia' o 'problema'?",
+      "options": [
+        "Canvien la -a per -es.",
+        "Afegixen una -s (dias).",
+        "Són invariables.",
+        "Afegixen -ons."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Els pocs noms masculins acabats en -a fan el plural canviant la -a per -es (dies, problemes). (Fuente: Página 7, Sección: 1. 3. La flexió de nombre dels noms)"
+    },
+    {
+      "question": "Quin canvi ortogràfic pateix la paraula 'botiga' en fer el plural?",
+      "options": [
+        "Botiges",
+        "Botigues",
+        "Botiguis",
+        "Botigons"
+      ],
+      "correctAnswer": 1,
+      "explanation": "En els femenins, el canvi de -a a -es pot provocar canvis com de -ga a -gues. (Fuente: Página 8, Sección: 1. 3. La flexió de nombre dels noms)"
+    },
+    {
+      "question": "Quines d'aquestes paraules s'acostumen a usar només en singular perquè no són comptables?",
+      "options": [
+        "Vacances i postres.",
+        "Aigua, vi i pa.",
+        "Llibres i taules.",
+        "Homes i dones."
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'aigua, el vi, el pa i l'oli s'acostumen a dir només en singular. (Fuente: Página 8, Sección: 1. 3. La flexió de nombre dels noms)"
+    },
+    {
+      "question": "Quina és la funció principal de l'adjectiu?",
+      "options": [
+        "Substituir el nom en la frase.",
+        "Modificar el nom indicant-ne les qualitats.",
+        "Connectar dues oracions subordinades.",
+        "Indicar l'acció del subjecte."
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'adjectiu és la paraula que modifica el nom indicant-ne les qualitats. (Fuente: Página 9, Sección: 2. 1. El gènere i nombre dels adjectius)"
+    },
+    {
+      "question": "Quantes formes sol tenir un adjectiu per a cobrir gènere i nombre?",
+      "options": [
+        "Dues formes.",
+        "Una única forma invariable.",
+        "Tres formes.",
+        "Quatre formes."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Un adjectiu sol tenir quatre formes: masculí singular, femení singular, masculí plural i femení plural. (Fuente: Página 9, Sección: 2. 1. El gènere i nombre dels adjectius)"
+    },
+    {
+      "question": "Quin és el femení de l'adjectiu 'antic'?",
+      "options": [
+        "Antica",
+        "Antiga",
+        "Antiqua",
+        "Antitja"
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'adjectiu 'antic' fa el femení en 'antiga' per un canvi ortogràfic. (Fuente: Página 10, Sección: 2. 2. Flexió de gènere dels adjectius)"
+    },
+    {
+      "question": "Quin d'aquests adjectius és invariable pel que fa al gènere?",
+      "options": [
+        "Alt",
+        "Negre",
+        "Intel·ligent (o terminats en -nt com 'interessant')",
+        "Ros"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Adjectius com els acabats en -nt (interessant) són invariables en gènere. (Fuente: Página 11, Sección: 2. 2. Flexió de gènere dels adjectius)"
+    },
+    {
+      "question": "Quin és el plural masculí de l'adjectiu 'rodó'?",
+      "options": [
+        "Rodós",
+        "Rodons",
+        "Rodones",
+        "Rodoos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Els adjectius acabats en vocal accentuada fan el plural masculí en -ns (rodo -> rodons). (Fuente: Página 11, Sección: 2. 3. Flexió de nombre dels adjectius)"
+    },
+    {
+      "question": "Com fan el plural masculí els adjectius acabats en -s, -x, -ç com 'baix' o 'feliç'?",
+      "options": [
+        "Afegint -os.",
+        "Afegint només -s.",
+        "Canviant la lletra final per -es.",
+        "Són invariables en plural."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Aquests adjectius afegeixen -os (baixos, feliços). (Fuente: Página 12, Sección: 2. 3. Flexió de nombre dels adjectius)"
+    },
+    {
+      "question": "Quin és el plural masculí de l'adjectiu 'lleig'?",
+      "options": [
+        "Lleigs o lleitjos.",
+        "Lleigos.",
+        "Lleiges.",
+        "Lleijòs."
+      ],
+      "correctAnswer": 0,
+      "explanation": "L'adjectiu 'lleig' pot fer el plural com 'lleigs' o 'lleitjos'. (Fuente: Página 12, Sección: 2. 3. Flexió de nombre dels adjectius)"
+    },
+    {
+      "question": "Com formen el plural els adjectius femenins que acaben en -a?",
+      "options": [
+        "Afegint -ns.",
+        "Canviant la -a per -es.",
+        "Afegint una -s.",
+        "Canviant la -a per -ons."
+      ],
+      "correctAnswer": 1,
+      "explanation": "La majoria dels adjectius femenins fan el plural canviant la -a per -es. (Fuente: Página 12, Sección: 2. 3. Flexió de nombre dels adjectius)"
+    },
+    {
+      "question": "En el cas dels adjectius invariables en gènere (ex: gran), com es forma el femení plural?",
+      "options": [
+        "Té la mateixa forma que el masculí plural.",
+        "Acaba sempre en -es.",
+        "No té plural.",
+        "Acaba en -ons."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Pel que fa als adjectius invariables, el femení plural té la mateixa forma que el masculí plural (ex: grans). (Fuente: Página 13, Sección: 2. 3. Flexió de nombre dels adjectius)"
+    },
+    {
+      "question": "Què han de compartir l'adjectiu i el nom per a que hi hagi concordança?",
+      "options": [
+        "Només el nombre.",
+        "Gènere, nombre i la primera lletra.",
+        "Mateix gènere i mateix nombre.",
+        "Només el gènere."
+      ],
+      "correctAnswer": 2,
+      "explanation": "La concordança exigeix que l'adjectiu tingui el mateix gènere i nombre que el nom que qualifica. (Fuente: Página 14, Sección: 2. 4. La concordança)"
+    },
+    {
+      "question": "On es col·loca generalment l'adjectiu respecte al nom en català?",
+      "options": [
+        "Sempre al principi de la frase.",
+        "Després del nom que qualifica.",
+        "Entremig de dos noms.",
+        "Abans del nom obligatòriament."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Generalment, l'adjectiu es col·loca després del nom que qualifica. (Fuente: Página 14, Sección: 3. La col·locació de l'adjectiu)"
+    },
+    {
+      "question": "Com es forma el grau superlatiu d'un adjectiu?",
+      "options": [
+        "Afegint -ment al final.",
+        "Afegint -íssim a la forma masculina.",
+        "Posant la paraula 'molt' després de l'adjectiu.",
+        "Duplicant l'adjectiu."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El superlatiu es forma afegint -íssim a la forma masculina de l'adjectiu. (Fuente: Página 15, Sección: 3. 1. El grau de l'adjectiu)"
+    },
+    {
+      "question": "Quin és el superlatiu masculí singular de 'nou'?",
+      "options": [
+        "Nouíssim",
+        "Novíssim",
+        "Noiadíssim",
+        "Novesíssim"
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'adjectiu 'nou' fa el superlatiu 'novíssim'. (Fuente: Página 15, Sección: 3. 1. El grau de l'adjectiu)"
+    },
+    {
+      "question": "Dins del lèxic de la ciutat, on es classifiquen l'ajuntament i la biblioteca?",
+      "options": [
+        "Vida i ambient.",
+        "Ubicació i entorn.",
+        "Infraestructures i edificis.",
+        "Espais naturals."
+      ],
+      "correctAnswer": 2,
+      "explanation": "L'ajuntament i la biblioteca s'inclouen en la categoria d'infraestructures i edificis. (Fuente: Página 16, Sección: 4. 1. Lèxic per descriure una ciutat)"
+    },
+    {
+      "question": "Quin tipus de clima es menciona com a exemple en el lèxic descriptiu?",
+      "options": [
+        "Clima sec, humit o mediterrani.",
+        "Clima polar o tropical.",
+        "Només clima continental.",
+        "Clima oceànic."
+      ],
+      "correctAnswer": 0,
+      "explanation": "El text esmenta el clima sec, humit i mediterrani. (Fuente: Página 17, Sección: Clima)"
+    }
+  ]
+}

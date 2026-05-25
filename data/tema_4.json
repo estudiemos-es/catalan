@@ -1,0 +1,335 @@
+{
+  "title": "CATALÀ - UNITAT 4: ELS VERBS",
+  "items": [
+    {
+      "question": "¿Qué expresa el verbo en la oración 'El meu cotxe funciona amb energia solar'?",
+      "options": [
+        "Un estado en el que se encuentra una cosa.",
+        "Una acción que realiza una cosa.",
+        "Un proceso que experimenta una persona.",
+        "Una característica permanente de un objeto."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El texto indica que en esa frase específica, el verbo 'funciona' expresa una acción realizada por una cosa. (Fuente: Página 3, Sección: 1. Els verbs)"
+    },
+    {
+      "question": "¿Qué categorías gramaticales adopta un verbo a través de la conjugación según el texto?",
+      "options": [
+        "Tiempo, aspecto, modo, número, persona y, a veces, género.",
+        "Únicamente tiempo, modo y persona.",
+        "Sujeto, predicado, tiempo y número.",
+        "Solo tiempo cronológico y género masculino/femenino."
+      ],
+      "correctAnswer": 0,
+      "explanation": "La conjugación permite expresar tiempo, aspecto, modo, número, persona y, en el caso del participio, género. (Fuente: Página 4, Sección: 1. 1. Les conjugacions)"
+    },
+    {
+      "question": "¿Cómo se clasifican las tres conjugaciones del catalán según la terminación del infinitivo?",
+      "options": [
+        "Primera (-ar), segunda (-er/-re), tercera (-ir).",
+        "Primera (-er), segunda (-ar), tercera (-ir).",
+        "Primera (-as), segunda (-es), tercera (-is).",
+        "Primera (-an), segunda (-en), tercera (-in)."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Los verbos se clasifican en tres conjugaciones: -ar para la primera, -e (-er/-re) para la segunda e -i (-ir) para la tercera. (Fuente: Página 4, Sección: 1. 1. Les conjugacions)"
+    },
+    {
+      "question": "¿Cuál es la característica principal de los verbos regulares respecto a su raíz?",
+      "options": [
+        "La raíz cambia según el tiempo verbal.",
+        "La raíz o lexema es invariable.",
+        "La raíz solo cambia en la primera persona.",
+        "La raíz desaparece en el infinitivo."
+      ],
+      "correctAnswer": 1,
+      "explanation": "En los verbos regulares, la raíz o lexema se mantiene invariable al añadir los morfemas. (Fuente: Página 4, Sección: 1. 1. Les conjugacions)"
+    },
+    {
+      "question": "¿Qué vocal predomina en las terminaciones de la tercera conjugación?",
+      "options": [
+        "La vocal -a.",
+        "La vocal -e.",
+        "La vocal -i.",
+        "La vocal -u."
+      ],
+      "correctAnswer": 2,
+      "explanation": "La tercera conjugación se diferencia por tener la vocal -i como predominante en la mayoría de sus terminaciones. (Fuente: Página 4, Sección: 1. 1. Les conjugacions)"
+    },
+    {
+      "question": "¿Cómo se denominan los verbos que se construyen con un pronombre como 'llevar-se'?",
+      "options": [
+        "Verbos auxiliares.",
+        "Verbos pronominales.",
+        "Verbos impersonales.",
+        "Verbos incoativos."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Los verbos que añaden el pronombre 'es/se' al infinitivo se llaman pronominales. (Fuente: Página 5, Sección: 1. 1. Les conjugacions)"
+    },
+    {
+      "question": "¿Qué dos verbos de la primera conjugación son los únicos irregulares?",
+      "options": [
+        "Anar y estar.",
+        "Parlar y cantar.",
+        "Anar y venir.",
+        "Estar y fer."
+      ],
+      "correctAnswer": 0,
+      "explanation": "En la primera conjugación, todos los verbos son regulares excepto 'anar' y 'estar'. (Fuente: Página 5, Sección: 1. 1. Les conjugacions)"
+    },
+    {
+      "question": "¿A qué conjugación pertenecen los verbos irregulares 'dir' y 'dur'?",
+      "options": [
+        "A la primera conjugación.",
+        "A la segunda conjugación.",
+        "A la tercera conjugación.",
+        "A una categoría especial fuera de las tres conjugaciones."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Los verbos 'dir' y 'dur' se consideran pertenecientes a la segunda conjugación. (Fuente: Página 5, Sección: 1. 1. Les conjugacions)"
+    },
+    {
+      "question": "¿Qué elemento añaden los verbos incoativos de la tercera conjugación en algunas formas?",
+      "options": [
+        "El incremento -esc-.",
+        "El incremento -ix-.",
+        "El incremento -eix-.",
+        "El incremento -is-."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Los verbos incoativos añaden -eix- después de la raíz en ciertas formas del presente. (Fuente: Página 5, Sección: 1. 1. Les conjugacions)"
+    },
+    {
+      "question": "¿Cuál es la denominación actual del antiguo 'Pretèrit imperfet d’indicatiu'?",
+      "options": [
+        "Passat simple.",
+        "Present continu.",
+        "Imperfet d'indicatiu.",
+        "Perfet d'indicatiu."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Según la tabla de correspondencias, el antiguo pretérito imperfecto ahora se denomina imperfet d'indicatiu. (Fuente: Página 6, Sección: 1. 2. El temps verbal)"
+    },
+    {
+      "question": "Si una persona dice 'Vaig treballar de monitor' para indicar que la acción está totalmente acabada, ¿qué tiempo usa?",
+      "options": [
+        "Perfet d'indicatiu.",
+        "Passat perifràstic d'indicatiu.",
+        "Imperfet d'indicatiu.",
+        "Futur simple."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El pasado perifrástico se usa para presentar hechos como una experiencia pasada completamente terminada. (Fuente: Página 6, Sección: 1. 2. El temps verbal)"
+    },
+    {
+      "question": "¿Qué modo verbal se utiliza para expresar un hecho de manera objetiva?",
+      "options": [
+        "Subjuntiu.",
+        "Imperatiu.",
+        "Indicatiu.",
+        "Infinitiu."
+      ],
+      "correctAnswer": 2,
+      "explanation": "El indicativo es el modo con el cual un hecho se presenta de una manera objetiva. (Fuente: Página 7, Sección: 1. 3. El mode verbal)"
+    },
+    {
+      "question": "¿Para qué se utiliza el modo subjuntivo?",
+      "options": [
+        "Para dar órdenes directas al receptor.",
+        "Para presentar hechos objetivos y realidades universales.",
+        "Para marcar un hecho subjetivamente (valoración, deseo, duda).",
+        "Para realizar preguntas sobre el pasado."
+      ],
+      "correctAnswer": 2,
+      "explanation": "El subjuntivo se usa para valorar, cuestionar o expresar incertidumbre, deseo o voluntad. (Fuente: Página 7, Sección: 1. 3. El mode verbal)"
+    },
+    {
+      "question": "¿Cuál es la terminación de la primera persona del singular (jo) en el presente de indicativo de 'parlar'?",
+      "options": [
+        "parl-i.",
+        "parl-es.",
+        "parl-o.",
+        "parl-a."
+      ],
+      "correctAnswer": 2,
+      "explanation": "En el presente de indicativo regular de la 1ª conjugación, la primera persona termina en -o (parlo). (Fuente: Página 8, Sección: 1. 4. 1. El present d’indicatiu)"
+    },
+    {
+      "question": "¿Cuál es la forma de la primera persona del singular (jo) del verbo 'ser' en presente de indicativo?",
+      "options": [
+        "estinc.",
+        "soc.",
+        "estic.",
+        "he."
+      ],
+      "correctAnswer": 1,
+      "explanation": "La tabla de verbos irregulares muestra que la primera persona del verbo 'ser' es 'soc'. (Fuente: Página 9, Sección: 1. 4. 1. El present d’indicatiu)"
+    },
+    {
+      "question": "¿Cuál es la forma correcta de 'jo' en presente de indicativo para el verbo 'viure'?",
+      "options": [
+        "viu.",
+        "vis.",
+        "vinc.",
+        "visc."
+      ],
+      "correctAnswer": 3,
+      "explanation": "El verbo 'viure' es irregular y su primera persona es 'visc'. (Fuente: Página 9, Sección: 1. 4. 1. El present d’indicatiu)"
+    },
+    {
+      "question": "¿Qué cambio ortográfico ocurre en el verbo 'tancar' ante la terminación de la segunda persona 'es' (tu)?",
+      "options": [
+        "La 'c' cambia a 'qu' (tanques).",
+        "La 'c' cambia a 'ç' (tançes).",
+        "La 'c' se mantiene igual (tances).",
+        "La 'c' cambia a 'g' (tanges)."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Para mantener el sonido, la 'c' de 'tancar' pasa a 'qu' delante de 'e' (tanques). (Fuente: Página 10, Sección: 1. 4. 1. El present d’indicatiu)"
+    },
+    {
+      "question": "¿Cuál de los siguientes es un uso del presente de indicativo?",
+      "options": [
+        "Expresar una acción que ocurrió ayer.",
+        "Dar órdenes en registros formales exclusivamente.",
+        "Situar una acción en el futuro cuando es un hecho seguro.",
+        "Expresar deseos hipotéticos."
+      ],
+      "correctAnswer": 2,
+      "explanation": "El presente de indicativo se usa para situar acciones futuras presentadas como seguras. (Fuente: Página 11, Sección: 1. 4. 1. El present d’indicatiu)"
+    },
+    {
+      "question": "¿Qué personas gramaticales tiene el modo imperativo?",
+      "options": [
+        "Todas las personas (yo, tú, él, etc.).",
+        "Solo 2ª persona (singular/plural) y 1ª persona del plural.",
+        "Solo las terceras personas del singular.",
+        "Únicamente la segunda persona del singular."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El imperativo solo tiene 2ª persona (tu, vostè, vosaltres, vostès) y 1ª persona del plural (nosaltres). (Fuente: Página 12, Sección: 1. 5. L’imperatiu)"
+    },
+    {
+      "question": "¿Cuál es la forma de imperativo para 'tu' del verbo 'venir'?",
+      "options": [
+        "ve.",
+        "vine.",
+        "vingui.",
+        "ven."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El verbo 'venir' tiene la forma irregular 'vine' para la segunda persona del singular en imperativo. (Fuente: Página 12, Sección: 1. 5. L’imperatiu)"
+    },
+    {
+      "question": "¿Cuál de las siguientes NO es una forma no personal del verbo?",
+      "options": [
+        "Infinitiu.",
+        "Gerundi.",
+        "Participi.",
+        "Present."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Las formas no personales son el infinitivo, el gerundio y el participio. El presente es una forma conjugada. (Fuente: Página 13, Sección: 1. 6. Les formes no personals)"
+    },
+    {
+      "question": "¿Qué función suele desempeñar el infinitivo en una oración?",
+      "options": [
+        "Suele funcionar como un adjetivo.",
+        "Suele funcionar como un nombre.",
+        "Suele funcionar como un adverbio de tiempo.",
+        "Suele funcionar como un nexo de unión."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El infinitivo es una forma invariable que suele funcionar como un nombre. (Fuente: Página 14, Sección: 1. 6. 1. 1. L’infinitiu)"
+    },
+    {
+      "question": "¿Qué forma no personal suele funcionar como un adverbio y hace referencia a una acción en transcurso?",
+      "options": [
+        "El participi.",
+        "L'infinitiu.",
+        "El gerundi.",
+        "L'imperatiu."
+      ],
+      "correctAnswer": 2,
+      "explanation": "El gerundio es la forma que funciona como adverbio y refiere a una acción en su transcurso. (Fuente: Página 14, Sección: 1. 6. 1. 2. El gerundi)"
+    },
+    {
+      "question": "¿Cuándo es variable el participio en género y número?",
+      "options": [
+        "Siempre, en todos los casos.",
+        "Cuando forma el 'perfet d’indicatiu'.",
+        "Cuando funciona como un adjetivo.",
+        "Nunca, es siempre invariable."
+      ],
+      "correctAnswer": 2,
+      "explanation": "El participio concuerda en género y número con el nombre cuando funciona como un adjetivo. (Fuente: Página 14, Sección: 1. 6. 1. 3. El participi)"
+    },
+    {
+      "question": "¿Cuál de estas expresiones pertenece a un estado anímico positivo?",
+      "options": [
+        "Estar de mal humor.",
+        "Sentir-se motivat.",
+        "Estar preocupat.",
+        "Sentir-se sol."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Sentirse motivado es parte del léxico de estado anímico positivo. (Fuente: Página 15, Sección: 2. 1. 1. Estat anímic positiu)"
+    },
+    {
+      "question": "¿Qué expresión se utiliza para indicar un estado anímico negativo?",
+      "options": [
+        "Tinc el dia bo.",
+        "Em sento amb energia.",
+        "Estic fins al capdamunt.",
+        "Estic de bon humor."
+      ],
+      "correctAnswer": 2,
+      "explanation": "'Estic fins al capdamunt' es una expresión de estado anímico negativo que significa estar harto. (Fuente: Página 16, Sección: 2. 1. 2. Estat anímic negatiu)"
+    },
+    {
+      "question": "¿Qué término describe un estado físico negativo relacionado con la falta de fuerzas?",
+      "options": [
+        "Estar actiu.",
+        "Estar descansat.",
+        "Estar fluix.",
+        "Estar en forma."
+      ],
+      "correctAnswer": 2,
+      "explanation": "'Estar fluix / sense forces' se clasifica como un estado físico negativo (malament). (Fuente: Página 16, Sección: 2. 1. 3. Estat físic)"
+    },
+    {
+      "question": "¿Cuál de los siguientes es un estado interno o mental?",
+      "options": [
+        "Tenir febre.",
+        "Estar bloquejat.",
+        "Tenir tos.",
+        "Estar satisfet."
+      ],
+      "correctAnswer": 1,
+      "explanation": "'Estar bloquejat / desconcertat' se incluye dentro de los estados internos o mentales. (Fuente: Página 16, Sección: 2. 1. 4. Estats interns / mentals)"
+    },
+    {
+      "question": "En la expresión 'Estic fet pols', ¿cómo se encuentra la persona?",
+      "options": [
+        "Se encuentra muy bien físicamente.",
+        "Se encuentra muy cansada o mal físicamente.",
+        "Está muy contenta y animada.",
+        "Está concentrada en su trabajo."
+      ],
+      "correctAnswer": 1,
+      "explanation": "'Estic fet pols' es una expresión para indicar que uno no se encuentra bien o está agotado. (Fuente: Página 16, Sección: 2. 1. 3. Estat físic)"
+    },
+    {
+      "question": "¿Cuál es la forma de la segunda persona del plural (vosaltres) en el presente de indicativo de 'perdre'?",
+      "options": [
+        "perdem.",
+        "perdeu.",
+        "perden.",
+        "perds."
+      ],
+      "correctAnswer": 1,
+      "explanation": "La tabla de verbos de la 2ª conjugación indica que para 'vosaltres' la forma es 'perdeu'. (Fuente: Página 8, Sección: 1. 4. 1. El present d’indicatiu)"
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "title": "CATALÀ - UNITAT 10: LA CARTA, EL CORREU I L'INFORME",
+  "items": [
+    {
+      "question": "Dins l’estructura d’una carta, en quina part s’escriu el lloc i la data?",
+      "options": [
+        "A la part superior dreta",
+        "A la part inferior esquerra",
+        "Just abans de la signatura",
+        "Al final del cos del missatge"
+      ],
+      "correctAnswer": 0,
+      "explanation": "El lloc i la data s’escriuen a la part superior dreta per indicar quan i on s’ha escrit la carta. (Fuente: Página 3, Sección: 1. La carta)"
+    },
+    {
+      "question": "Quina de les següents és una salutació pròpia d’una carta informal?",
+      "options": [
+        "Benvolgut senyor",
+        "Cordialment",
+        "Hola Marta!",
+        "Benvolguda senyora"
+      ],
+      "correctAnswer": 2,
+      "explanation": "En una carta informal s'utilitzen fórmules properes com 'Hola Marta!' o 'Estimada amiga'. (Fuente: Página 3, Sección: 1. La carta)"
+    },
+    {
+      "question": "Com es denomina la part principal d'una carta on s'explica el motiu de l'escrit?",
+      "options": [
+        "Salutació",
+        "Cos de la carta",
+        "Comiat",
+        "Signatura"
+      ],
+      "correctAnswer": 1,
+      "explanation": "El cos és la part principal on s'explica el motiu pel qual s'escriu, ja sigui per donar notícies o fer una sol·licitud. (Fuente: Página 3, Sección: 1. La carta)"
+    },
+    {
+      "question": "Quin comiat és habitual utilitzar en una carta de caràcter formal?",
+      "options": [
+        "Petons",
+        "Fins aviat",
+        "Una abraçada",
+        "Atentament"
+      ],
+      "correctAnswer": 3,
+      "explanation": "En el context formal, els comiats més habituals són 'Atentament', 'Cordialment' o 'Amb respecte'. (Fuente: Página 3, Sección: 1. La carta)"
+    },
+    {
+      "question": "Què es recomana incloure a la signatura d'una carta formal?",
+      "options": [
+        "Només el nom de pila",
+        "Només el cognom",
+        "El nom i, si cal, el cognom",
+        "Un pseudònim o inicials"
+      ],
+      "correctAnswer": 2,
+      "explanation": "En les cartes formals és millor posar el nom i el cognom per identificar correctament l'emissor. (Fuente: Página 3, Sección: 1. La carta)"
+    },
+    {
+      "question": "Quin tractament personal s'utilitza habitualment en una carta informal?",
+      "options": [
+        "Vostè",
+        "Tu",
+        "Vós",
+        "Vostès"
+      ],
+      "correctAnswer": 1,
+      "explanation": "La carta informal es caracteritza per l'ús del tractament de 'tu'. (Fuente: Página 5, Sección: 1. 2. Diferencies entre la carta formal i informal)"
+    },
+    {
+      "question": "Quin element NO és necessari escriure en un correu electrònic perquè el receptor ja el veu per defecte?",
+      "options": [
+        "L'assumpte",
+        "La salutació",
+        "La data",
+        "El cos del missatge"
+      ],
+      "correctAnswer": 2,
+      "explanation": "No cal escriure la data ni l'adreça de l'emissor perquè el sistema les mostra automàticament en rebre el missatge. (Fuente: Página 6, Sección: 2. El correu electrònic)"
+    },
+    {
+      "question": "Quina és la funció de l'assumpte en un correu electrònic?",
+      "options": [
+        "Identificar el receptor",
+        "Resumir el contingut del missatge",
+        "Substituir la signatura",
+        "Indicar el lloc de tramesa"
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'assumpte és un element obligatori que indica breument de què tracta el correu. (Fuente: Página 6, Sección: 2. El correu electrònic)"
+    },
+    {
+      "question": "Quin tractament es considera 'molt formal' en un correu electrònic?",
+      "options": [
+        "Tu",
+        "Vosaltres",
+        "Vostè",
+        "Vós"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Dins de l'escala de formalitat, el tractament de 'vós' es defineix com a molt formal. (Fuente: Página 7, Sección: 2. 1. Fórmules de salutació i de comiat)"
+    },
+    {
+      "question": "Quin element és clau per distribuir la informació en el cos d'un correu electrònic formal?",
+      "options": [
+        "Els paràgrafs",
+        "Les negretes",
+        "Les imatges",
+        "L'índex"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Els paràgrafs són l'element clau per distribuir adequadament la informació en el cos del correu. (Fuente: Página 7, Sección: 2. 1. Fórmules de salutació i de comiat)"
+    },
+    {
+      "question": "Quina expressió és útil per introduir un 'acusament de recepció' en un correu?",
+      "options": [
+        "Us comuniquem que...",
+        "Amb data d'avui he rebut...",
+        "Us demano que...",
+        "Confiem que..."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Per confirmar que s'ha rebut quelcom s'utilitza 'Amb data d'avui he rebut...' o 'En resposta al vostre correu...'. (Fuente: Página 7, Sección: 2. 1. Fórmules de salutació i de comiat)"
+    },
+    {
+      "question": "Quin tipus de llenguatge i to caracteritza l'informe?",
+      "options": [
+        "Llenguatge col·loquial i to proper",
+        "Llenguatge neutre i to impersonal",
+        "Llenguatge poètic i to subjectiu",
+        "Llenguatge arcaic i to solemne"
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'informe és un text estructurat que empra un llenguatge neutre i objectiu amb un to impersonal. (Fuente: Página 8, Sección: 3. L’informe)"
+    },
+    {
+      "question": "Quins són els tres eixos de la 'base d'orientació' per elaborar un informe?",
+      "options": [
+        "Inici, nus i desenllaç",
+        "Salutació, cos i comiat",
+        "Planificació, redacció i revisió",
+        "Títol, índex i resum"
+      ],
+      "correctAnswer": 2,
+      "explanation": "La base d'orientació es divideix en la planificació, la redacció i la revisió del text. (Fuente: Página 8, Sección: 3. L’informe)"
+    },
+    {
+      "question": "Què és el 'sumari' en un informe extens?",
+      "options": [
+        "La llista de pàgines",
+        "Una síntesi dels elements més rellevants",
+        "La bibliografia consultada",
+        "El llistat de gràfics"
+      ],
+      "correctAnswer": 1,
+      "explanation": "El resum o sumari és un text breu que exposa de manera sintètica els objectius i conclusions de l'informe. (Fuente: Página 8, Sección: 3. 1. Estructura de l’informe)"
+    },
+    {
+      "question": "Quin informe té com a funció aportar elements per a l'adopció d'una decisió (com concedir una llicència)?",
+      "options": [
+        "Informe tècnic",
+        "Informe de síntesi",
+        "Informe d'investigació",
+        "Informe de queixa"
+      ],
+      "correctAnswer": 0,
+      "explanation": "L'informe tècnic analitza i fonamenta les resolucions que s'han de prendre en procediments administratius. (Fuente: Página 9, Sección: 3. 2. Tipus d’informe)"
+    },
+    {
+      "question": "Quin tipus d'informe s'utilitza per proposar la contractació de personal entre unitats administratives?",
+      "options": [
+        "Informe de síntesi",
+        "Informe tècnic",
+        "Informe proposta",
+        "Informe d'investigació"
+      ],
+      "correctAnswer": 2,
+      "explanation": "L'informe proposta serveix perquè un titular d'una unitat proposi actuacions com ara contractar personal. (Fuente: Página 9, Sección: 3. 2. Tipus d’informe)"
+    },
+    {
+      "question": "Quin és l'objectiu principal d'un 'informe de síntesi'?",
+      "options": [
+        "Proposar noves lleis",
+        "Avaluar danys materials",
+        "Presentar resultats de camp",
+        "Aportar una visió ràpida i precisa d'una temàtica"
+      ],
+      "correctAnswer": 3,
+      "explanation": "L'objectiu de l'informe de síntesi és exposar l'estat d'una qüestió de manera concisa i ordenada. (Fuente: Página 9, Sección: 3. 2. Tipus d’informe)"
+    },
+    {
+      "question": "Quin adjectiu s'utilitza per descriure una feina que es repeteix sempre igual?",
+      "options": [
+        "Creativa",
+        "Rutinària",
+        "Flexible",
+        "Exigent"
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'adjectiu 'rutinari/rutinària' s'inclou dins del vocabulari per comparar feines de caràcter repetitiu. (Fuente: Página 9, Sección: 4. 1. Adjectius útils per comparar feines)"
+    },
+    {
+      "question": "Quina estructura s'utilitza per expressar una comparació d'igualtat?",
+      "options": [
+        "Més... que",
+        "Menys... que",
+        "Tan... com",
+        "Molt... per a"
+      ],
+      "correctAnswer": 2,
+      "explanation": "La igualtat s'expressa amb l'estructura 'tan... com' (ex: tan interessant com). (Fuente: Página 10, Sección: 4. 3. Estructures comparatives bàsiques)"
+    },
+    {
+      "question": "Com s'expressa la superioritat en una comparació?",
+      "options": [
+        "Més... que",
+        "Tan... que",
+        "Menys... com",
+        "Poc... com"
+      ],
+      "correctAnswer": 0,
+      "explanation": "L'estructura de superioritat és 'més... que' (ex: més ben pagat que). (Fuente: Página 10, Sección: 4. 3. Estructures comparatives bàsiques)"
+    },
+    {
+      "question": "Dins el vocabulari laboral, què significa treballar 'per torns'?",
+      "options": [
+        "Treballar sol",
+        "Treballar en diferents franges horàries rotatives",
+        "Treballar sense cobrar",
+        "Treballar des de casa"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Treballar per torns és una de les expressions habituals per descriure la modalitat de la jornada. (Fuente: Página 10, Sección: 4. 4. Vocabulari per parlar de condicions laborals)"
+    },
+    {
+      "question": "Quin terme s'utilitza per referir-se al document on apareix el sou mensual?",
+      "options": [
+        "Contracte",
+        "Nòmina",
+        "Torn",
+        "Càrrega"
+      ],
+      "correctAnswer": 1,
+      "explanation": "La nòmina (o sou/salari) és el terme utilitzat per parlar del pagament per la feina. (Fuente: Página 10, Sección: 4. 4. Vocabulari per parlar de condicions laborals)"
+    },
+    {
+      "question": "Quina expressió indica una bona relació entre els companys de feina?",
+      "options": [
+        "Bon ambient laboral",
+        "Càrrega de feina",
+        "Estabilitat laboral",
+        "Jornada completa"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Tenir un 'bon ambient laboral' significa que la relació amb els companys és positiva. (Fuente: Página 10, Sección: 4. 4. Vocabulari per parlar de condicions laborals)"
+    },
+    {
+      "question": "Què expressa l'estructura 'menys... que'?",
+      "options": [
+        "Superioritat",
+        "Igualtat",
+        "Inferioritat",
+        "Finalitat"
+      ],
+      "correctAnswer": 2,
+      "explanation": "L'estructura 'menys... que' serveix per realitzar comparacions d'inferioritat. (Fuente: Página 10, Sección: 4. 3. Estructures comparatives bàsiques)"
+    },
+    {
+      "question": "Quin tipus de contracte és l'oposat a un 'contracte temporal'?",
+      "options": [
+        "Contracte parcial",
+        "Contracte flexible",
+        "Contracte rutinari",
+        "Contracte indefinit"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Dins les condicions laborals es diferencia entre contracte indefinit i temporal. (Fuente: Página 10, Sección: 4. 4. Vocabulari per parlar de condicions laborals)"
+    },
+    {
+      "question": "Quina fórmula de comiat és adequada per a un correu electrònic informal a un amic?",
+      "options": [
+        "Cordialment",
+        "Atentament",
+        "Petons i abraçades",
+        "Amb respecte"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Expressions com 'Petons i abraçades' s'utilitzen en contextos d'alta confiança o informals. (Fuente: Página 7, Sección: 2. 1. Fórmules de salutació i de comiat)"
+    },
+    {
+      "question": "En un informe, per què s'utilitza un to impersonal?",
+      "options": [
+        "Perquè no se sap qui l'escriu",
+        "Per garantir l'objectivitat de la informació",
+        "Perquè és més curt d'escriure",
+        "Perquè no va dirigit a ningú"
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'ús d'un to impersonal i neutre busca transmetre la informació de forma objectiva. (Fuente: Página 8, Sección: 3. L’informe)"
+    },
+    {
+      "question": "Quin tipus d'informe presentaria els resultats d'un 'treball de camp'?",
+      "options": [
+        "Informe d'investigació",
+        "Informe proposta",
+        "Informe de síntesi",
+        "Informe tècnic"
+      ],
+      "correctAnswer": 0,
+      "explanation": "L'informe d'investigació presenta resultats d'estudis o treballs de camp sobre temes específics. (Fuente: Página 9, Sección: 3. 2. Tipus d’informe)"
+    },
+    {
+      "question": "A quina part del correu electrònic s'exposa el motiu principal de l'escrit?",
+      "options": [
+        "Introducció (dins del cos)",
+        "Signatura",
+        "Salutació",
+        "Conclusió"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Dins del cos del correu, la introducció és on s'indica el motiu pel qual s'escriu. (Fuente: Página 6, Sección: 2. El correu electrònic)"
+    },
+    {
+      "question": "Què s'ha de mantenir durant tot el text d'un correu electrònic per ser coherent?",
+      "options": [
+        "El mateix color de lletra",
+        "El tractament escollit (tu/vostè/vós)",
+        "La data i l'hora",
+        "Les mateixes imatges"
+      ],
+      "correctAnswer": 1,
+      "explanation": "És important mantenir el tractament escollit (vostè, vós, tu) al llarg de tot el text. (Fuente: Página 7, Sección: 2. 1. Fórmules de salutació i de comiat)"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CATALÀ - Examen Online</title>
+    <style>
+        :root {
+            /* Green Theme (Gestion Inmobiliaria) */
+            --bg: #0f172a;
+            --panel: rgba(15, 23, 42, 0.95);
+            --text: #f0fdf4;
+            --muted: #94a3b8;
+            --neon-main: #10b981;
+            /* Emerald 500 */
+            --neon-alt: #34d399;
+            /* Emerald 400 */
+            --border: #1e293b;
+            --shadow: 0 6px 16px rgba(16, 185, 129, 0.25);
+            --radius: 10px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html,
+        body {
+            height: 100%;
+            overflow-y: scroll;
+            scrollbar-width: none;
+        }
+
+        body::-webkit-scrollbar {
+            display: none;
+        }
+
+        body {
+            font-family: system-ui, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial;
+            color: var(--text);
+            background: var(--bg);
+        }
+
+        canvas#bgCanvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: var(--bg);
+        }
+
+        .wrap {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        header.app {
+            text-align: center;
+            margin: 18px 0 14px;
+        }
+
+        header.app h1 {
+            margin: 0;
+            font-size: clamp(1.2rem, 4vw, 2.2rem);
+            color: var(--neon-main);
+            text-shadow: 0 0 8px rgba(16, 185, 129, 0.35), 0 0 14px rgba(52, 211, 153, 0.25);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 14px;
+            margin-top: 20px;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px 14px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            background: rgba(30, 41, 59, 0.85);
+            text-decoration: none;
+            color: var(--text);
+            box-shadow: var(--shadow);
+            transition: all .2s ease-in-out;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-3px) scale(1.02);
+            border-color: var(--neon-main);
+            box-shadow: 0 0 8px var(--neon-main), 0 0 16px var(--neon-alt), 0 0 30px rgba(16, 185, 129, 0.4);
+        }
+
+        .card .kicker {
+            font-size: .9rem;
+            font-weight: 700;
+            color: var(--neon-main);
+            margin-bottom: 6px;
+            letter-spacing: .4px;
+        }
+
+        .card strong {
+            font-size: .95rem;
+            letter-spacing: .4px;
+            color: var(--text);
+        }
+
+        .badge {
+            margin-top: 8px;
+            font-size: .75rem;
+            padding: 4px 8px;
+            border-radius: 999px;
+            border: 1px solid #334155;
+            background: #0f172a;
+            color: var(--muted);
+        }
+
+        .card.disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            border-color: #334155;
+        }
+
+        .card.disabled:hover {
+            transform: none;
+            box-shadow: none;
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="bgCanvas"></canvas>
+
+    <div class="wrap" id="app">
+        <header class="app">
+            <h1>CATALÀ</h1>
+        </header>
+
+        <section class="grid" id="grid"></section>
+    </div>
+
+    <script>
+        // Fondo dinámico Senyera (Yellow/Gold)
+        const canvas = document.getElementById("bgCanvas");
+        const ctx = canvas.getContext("2d");
+        let particles = [];
+
+        function resize() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            particles = Array.from({ length: 100 }, () => ({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                r: Math.random() * 2 + 1,
+                dx: (Math.random() - 0.5) * 0.6,
+                dy: (Math.random() - 0.5) * 0.6
+            }));
+        }
+        function draw() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.fillStyle = "#fbbf24"; /* Amber 400 (Senyera Yellow) */
+            particles.forEach(p => {
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                ctx.fill();
+                p.x += p.dx;
+                p.y += p.dy;
+                if (p.x < 0 || p.x > canvas.width) p.dx *= -1;
+                if (p.y < 0 || p.y > canvas.height) p.dy *= -1;
+            });
+            requestAnimationFrame(draw);
+        }
+        window.addEventListener("resize", resize);
+        resize();
+        draw();
+
+        // Script de temas
+        (function () {
+            // Titles for Catalan Course
+            const titulos = {
+                1: "L'ALFABET I ELS SONS",
+                2: "ELS NOMS I ADJECTIUS",
+                3: "ELS DETERMINANTS I PRONOMS",
+                4: "ELS VERBS",
+                5: "LES PREPOSICIONS I EL PASSAT",
+                6: "ELS ADVERBIS I EL MENJAR",
+                7: "L'ORACIÓ I",
+                8: "L'ORACIÓ II",
+                9: "EL TEXT",
+                10: "LA CARTA, EL CORREU I L'INFORME"
+            };
+
+            const temas = Array.from({ length: 10 }, (_, i) => {
+                const n = i + 1;
+                const tituloEspecifico = titulos[n] || `TEMA ${n}`;
+                const disponible = true; // All 1 to 10 are available now
+
+                return {
+                    numero: n,
+                    titulo: tituloEspecifico,
+                    href: `exam.html?tema=${n}`,
+                    disponible: disponible
+                };
+            });
+
+            const grid = document.getElementById('grid');
+
+            grid.innerHTML = temas.map(it => `
+                <a class="card ${it.disponible ? '' : 'disabled'}" href="${it.href}">
+                    <div class="kicker">EXAMEN</div>
+                    <strong>${it.titulo}</strong>
+                    <span class="badge">Unitat ${it.numero}</span>
+                </a>
+            `).join('');
+        })();
+    </script>
+</body>
+
+</html>

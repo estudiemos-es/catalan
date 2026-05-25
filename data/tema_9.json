@@ -1,0 +1,335 @@
+{
+  "title": "CATALÀ - UNITAT 9: EL TEXT",
+  "items": [
+    {
+      "question": "D'acord amb el text, quina propietat fa que un text estigui ben lligat mitjançant recursos gramaticals, fonètics i gràfics?",
+      "options": [
+        "L'adequació",
+        "La cohesió",
+        "La correcció",
+        "La coherència"
+      ],
+      "correctAnswer": 1,
+      "explanation": "La cohesió és la propietat que fa que un text estigui ben lligat mitjançant recursos i mecanismes gramaticals, fonètics i gràfics per facilitar-ne la comprensió. (Fuente: Página 3, Sección: 1. El text)"
+    },
+    {
+      "question": "Com es defineix la coherència en un text segons el material?",
+      "options": [
+        "Com la relació de significat entre les diferents parts del text segons el context",
+        "Com l'ús correcte de les normes ortogràfiques i gramaticals",
+        "Com la capacitat d'escriure frases llargues i complexes",
+        "Com la disposició gràfica dels paràgrafs en una pàgina"
+      ],
+      "correctAnswer": 0,
+      "explanation": "La coherència s'obté a partir de les relacions de significat entre les diferents parts del text, organitzades d'acord amb el context. (Fuente: Página 3, Sección: 1. El text)"
+    },
+    {
+      "question": "Quin tipus d'informació ens donen els connectors textuals?",
+      "options": [
+        "Sobre l'ortografia de les paraules difícils",
+        "Sobre la relació entre el significat de dues oracions o conjunts d'oracions",
+        "Sobre el nombre de síl·labes que té cada frase",
+        "Sobre la biografia de l'autor del text"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Els connectors informen sobre la relació que s'estableix entre el significat global de dues oracions o conjunts d'oracions d'un text. (Fuente: Página 4, Sección: 1. 1. Els connectors textuals)"
+    },
+    {
+      "question": "Quin connector s'utilitza per introduir informació situant-la al principi d'un text?",
+      "options": [
+        "Finalment",
+        "O sigui",
+        "Per començar",
+        "En canvi"
+      ],
+      "correctAnswer": 2,
+      "explanation": "El connector 'per començar' es fa servir per introduir informació situant-la al principi del text. (Fuente: Página 4, Sección: 1. 1. 1. Connectors d’addició)"
+    },
+    {
+      "question": "A més d'afegir informació, quin matís pot introduir sovint el connector 'i'?",
+      "options": [
+        "Matís d'oposició",
+        "Matís consecutiu (una conseqüència)",
+        "Matís de dubte",
+        "Matís de lloc"
+      ],
+      "correctAnswer": 1,
+      "explanation": "El connector 'i' afegeix informació nova, sovint amb un matís consecutiu, introduint una conseqüència d'allò dit abans. (Fuente: Página 4, Sección: 1. 1. 1. Connectors d’addició)"
+    },
+    {
+      "question": "Per a què serveix el connector 'o sigui'?",
+      "options": [
+        "Per fer una explicació o dir en altres paraules el que s'ha dit abans",
+        "Per finalitzar un text de manera formal",
+        "Per preguntar l'hora al lloc de treball",
+        "Per contradir totalment l'oració anterior"
+      ],
+      "correctAnswer": 0,
+      "explanation": "El connector 'o sigui' es fa servir per fer una explicació o per dir en altres paraules allò que s'ha dit abans. (Fuente: Página 5, Sección: 1. 1. 2. Connectors d’explicació)"
+    },
+    {
+      "question": "Quins connectors s'utilitzen per indicar oposició o contrast?",
+      "options": [
+        "I / Per començar",
+        "Però / En canvi",
+        "Per tant / Com que",
+        "O sigui / Finalment"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Tant 'però' com 'en canvi' es fan servir per indicar oposició o restricció respecte d'allò que s'ha dit anteriorment. (Fuente: Página 5, Sección: 1. 1. 3. Connectors de contrast)"
+    },
+    {
+      "question": "A quin tipus de relació pertany el connector 'per tant'?",
+      "options": [
+        "Direcció",
+        "Causa",
+        "Comparació",
+        "Conseqüència"
+      ],
+      "correctAnswer": 3,
+      "explanation": "L'exemple 'Feia fred; per tant, vam sortir molt abrigats' classifica aquest connector dins de la categoria de conseqüència. (Fuente: Página 6, Sección: Conseqüència)"
+    },
+    {
+      "question": "Quin d'aquests connectors s'utilitza per expressar causa?",
+      "options": [
+        "Perquè",
+        "Tan gran com",
+        "On vas?",
+        "Més gran que"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Sota l'apartat de 'Causa', s'inclouen connectors com 'com que', 'perquè' i 'ja que'. (Fuente: Página 6, Sección: Causa)"
+    },
+    {
+      "question": "Què determina l'adequació d'un text segons el document?",
+      "options": [
+        "La quantitat de pàgines del document",
+        "El color de la lletra utilitzada",
+        "El nivell de formalitat adequat a la situació i al receptor",
+        "La velocitat de lectura del receptor"
+      ],
+      "correctAnswer": 2,
+      "explanation": "L'adequació fa referència al registre o nivell de formalitat adequat al tipus de text i a la situació comunicativa. (Fuente: Página 6, Sección: 2. L’adequació del text al receptor)"
+    },
+    {
+      "question": "Quina característica és pròpia d'un registre informal?",
+      "options": [
+        "El tractament de vós o de vostè",
+        "L'ús del tractament de tu",
+        "L'ús de connectors elaborats com 'això no obstant'",
+        "La precisió lèxica extrema"
+      ],
+      "correctAnswer": 1,
+      "explanation": "El tractament de 'tu' és un recurs que marca el nivell de formalitat informal d'un text. (Fuente: Página 6, Sección: 2. 1. Informal)"
+    },
+    {
+      "question": "Quin tipus de connectors solen aparèixer en els textos informals?",
+      "options": [
+        "Connectors curts com 'i', 'però', 'que'",
+        "Connectors molt elaborats com 'tanmateix'",
+        "Tecnicismes científics",
+        "No s'utilitzen mai connectors"
+      ],
+      "correctAnswer": 0,
+      "explanation": "En el registre informal és freqüent l'ús de connectors curts com 'i', 'però', 'que'... (Fuente: Página 6, Sección: 2. 1. Informal)"
+    },
+    {
+      "question": "Com es defineixen les solucions estàndard en un registre formal?",
+      "options": [
+        "L'ús de paraules vulgars",
+        "L'ús d'argot de carrer",
+        "Formes com 'els ho van donar' o 'aparteu-vos'",
+        "L'ús de frases sense connectors"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Dins de les característiques del registre formal se citen solucions estàndard com 'els ho van donar' o 'aparteu-vos'. (Fuente: Página 7, Sección: 2. 2. Formal)"
+    },
+    {
+      "question": "Què s'ha d'evitar per mantenir la precisió lèxica en un text formal?",
+      "options": [
+        "L'ús de diccionaris",
+        "L'ambigüitat de les frases i les paraules",
+        "L'ús de qualsevol tipus de signe de puntuació",
+        "L'escriptura en ordinador"
+      ],
+      "correctAnswer": 1,
+      "explanation": "En el registre formal cal evitar l'ambigüitat de les frases i paraules, tenint cura especial per la precisió lèxica. (Fuente: Página 7, Sección: 2. 2. Formal)"
+    },
+    {
+      "question": "Quin és l'objectiu principal d'un text descriptiu?",
+      "options": [
+        "Convèncer algú de comprar un producte",
+        "Explicar una història de ficció amb diàlegs",
+        "Fer veure al receptor un objecte, paisatge o persona mitjançant paraules",
+        "Donar ordres directes al treballador"
+      ],
+      "correctAnswer": 2,
+      "explanation": "La descripció és la representació d'un fet, circumstància o persona amb paraules per fer veure al receptor un objecte, paisatge o persona. (Fuente: Página 7, Sección: 3. El text descriptiu)"
+    },
+    {
+      "question": "Quina és la segona etapa recomanada per fer una descripció?",
+      "options": [
+        "Publicar el text a Internet",
+        "Analitzar els detalls seguint un ordre establert",
+        "Dibuixar l'objecte abans d'escriure",
+        "Llegir el text en veu alta"
+      ],
+      "correctAnswer": 1,
+      "explanation": "La segona etapa consisteix a analitzar-ho en detall seguint un ordre (de general a concret, de dalt a baix, etc.). (Fuente: Página 8, Sección: 3. El text descriptiu)"
+    },
+    {
+      "question": "Quan es diu que una descripció és objectiva?",
+      "options": [
+        "Quan l'autor hi dona la seva opinió personal",
+        "Quan pretén explicar o informar, com un article d'enciclopèdia",
+        "Quan l'autor està molt emocionat",
+        "Quan no té títol"
+      ],
+      "correctAnswer": 1,
+      "explanation": "La descripció pot ser objectiva si pretén explicar o informar, com per exemple un article d'enciclopèdia. (Fuente: Página 8, Sección: 3. 1. Característiques)"
+    },
+    {
+      "question": "Què caracteritza el punt de vista testimonial en una descripció?",
+      "options": [
+        "L'ús exclusiu de la tercera persona",
+        "Que l'emissor no forma part del que explica",
+        "Que l'emissor forma part del que explica i usa verbs en primera persona",
+        "Que es tracta d'una descripció d'objectes inanimats"
+      ],
+      "correctAnswer": 2,
+      "explanation": "El punt de vista és testimonial si l'emissor forma part del que explica i apareix al text amb verbs en primera persona. (Fuente: Página 8, Sección: 3. 1. Característiques)"
+    },
+    {
+      "question": "Quins són els temps verbals més habituals en les descripcions?",
+      "options": [
+        "Futur i condicional",
+        "Present i imperfet d'indicatiu",
+        "Passat anterior i futur perfet",
+        "Només s'utilitza l'infinitiu"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Els temps més habituals en els textos descriptius són el present i l'imperfet d'indicatiu. (Fuente: Página 8, Sección: 3. 2. Recursos)"
+    },
+    {
+      "question": "Quin signe de puntuació predomina en les descripcions a causa del seu caràcter enumeratiu?",
+      "options": [
+        "El parèntesi",
+        "L'exclamació",
+        "El guió baix",
+        "La coma"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Com que les descripcions acostumen a ser enumeratives, el signe que hi predomina és la coma. (Fuente: Página 9, Sección: 3. 2. Recursos)"
+    },
+    {
+      "question": "Segons el text, quina és una norma gramatical per als títols de les descripcions?",
+      "options": [
+        "Han d'anar sempre en majúscules",
+        "Els títols no porten punt final",
+        "Han de tenir un mínim de deu paraules",
+        "Sempre han d'anar entre cometes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Els textos descriptius han d'anar encapçalats per un títol i els títols no porten punt final. (Fuente: Página 9, Sección: 3. 2. Recursos)"
+    },
+    {
+      "question": "En el vocabulari de feina, com es diu la persona responsable d'un equip o superior?",
+      "options": [
+        "Tasca",
+        "Càrrec",
+        "Cap",
+        "Torn"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Dins del vocabulari general de les converses al treball, 'cap' es defineix com el superior o responsable. (Fuente: Página 10, Sección: 4. 1. 1. Vocabulari general)"
+    },
+    {
+      "question": "Quin verb d'ús habitual al treball s'utilitza quan s'acaba una tasca i s'entrega?",
+      "options": [
+        "Entregar",
+        "Arribar tard",
+        "Avisar",
+        "Planificar"
+      ],
+      "correctAnswer": 0,
+      "explanation": "El verb 'entregar' s'utilitza habitualment en el context de lliurar una tasca. (Fuente: Página 10, Sección: 4. 1. 2. Verbs habituals)"
+    },
+    {
+      "question": "Quina és la forma formal o neutra de l'expressió informal 'Tens un moment?'",
+      "options": [
+        "Què vols?",
+        "Em pots atendre un moment, si us plau?",
+        "Ets lliure?",
+        "Per què no vens?"
+      ],
+      "correctAnswer": 1,
+      "explanation": "La taula d'expressions útils identifica 'Em pots atendre un moment, si us plau?' com la versió formal de 'Tens un moment?'. (Fuente: Página 11, Sección: 4. 1. 3. Expressions útils)"
+    },
+    {
+      "question": "Com es diu de manera formal 'M'has enviat el correu?'",
+      "options": [
+        "Has pogut enviar-me el correu electrònic?",
+        "On és el meu correu?",
+        "El correu ha volat?",
+        "Vull el correu ara."
+      ],
+      "correctAnswer": 0,
+      "explanation": "La forma formal/neutra de demanar si s'ha enviat un correu és 'Has pogut enviar-me el correu electrònic?'. (Fuente: Página 11, Sección: 4. 1. 3. Expressions útils)"
+    },
+    {
+      "question": "Quina frase és típica en una conversa de feina per parlar de la disponibilitat immediata?",
+      "options": [
+        "Estic una mica ocupat/da ara mateix.",
+        "Anem a la platja?",
+        "No m'agrada el color d'aquest document.",
+        "Aquest ordinador és massa gran."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Entre les frases típiques de feina s'inclou 'Estic una mica ocupat/da ara mateix'. (Fuente: Página 11, Sección: 4. 1. 4. Frases típiques)"
+    },
+    {
+      "question": "Quin mot s'utilitza per referir-se a la data límit d'entrega d'una feina?",
+      "options": [
+        "Informe",
+        "Termini",
+        "Calendari",
+        "Full de càlcul"
+      ],
+      "correctAnswer": 1,
+      "explanation": "El mot 'termini' s'utilitza com a sinònim de data límit. (Fuente: Página 11, Sección: 4. 1. 5. Altres mots relacionats)"
+    },
+    {
+      "question": "Dins del vocabulari d'oficina, com s'anomena l'objecte que serveix per imprimir documents?",
+      "options": [
+        "Impressora",
+        "Arxiu",
+        "Telèfon",
+        "Full de càlcul"
+      ],
+      "correctAnswer": 0,
+      "explanation": "L'apartat d'altres mots relacionats inclou 'impressora' dins del lèxic de treball. (Fuente: Página 11, Sección: 4. 1. 5. Altres mots relacionats)"
+    },
+    {
+      "question": "En el registre informal, quina és la frase per preguntar com va un projecte?",
+      "options": [
+        "Com va la gestió del pla estratègic?",
+        "Què tal va tot?",
+        "Podria informar-me de l'estat actual?",
+        "Desitjaria conèixer el progrés."
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'expressió informal per preguntar pel progrés és 'Què tal va tot?'. (Fuente: Página 11, Sección: 4. 1. 3. Expressions útils)"
+    },
+    {
+      "question": "Quina d'aquestes paraules es defineix com a 'Franja horària assignada per treballar'?",
+      "options": [
+        "Reunió",
+        "Projecte",
+        "Tasca",
+        "Torn"
+      ],
+      "correctAnswer": 3,
+      "explanation": "En l'exercici de relació de paraules, el 'Torn' es defineix com la franja horària assignada per treballar. (Fuente: Página 12, Sección: 5. Posa’t a prova)"
+    }
+  ]
+}

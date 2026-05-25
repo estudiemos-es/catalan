@@ -1,0 +1,335 @@
+{
+  "title": "CATALÀ - UNITAT 1: L'ALFABET I ELS SONS",
+  "items": [
+    {
+      "question": "Quantes lletres té l'alfabet català?",
+      "options": [
+        "Vint-i-tres lletres",
+        "Vint-i-sis lletres",
+        "Vint-i-quatre lletres",
+        "Trenta lletres"
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'alfabet català té vint-i-sis lletres que s’anomenen i es pronuncien generalment segons el quadre normatiu. (Fuente: Página 3, Sección: 1. L’alfabet: les lletres i els sons)"
+    },
+    {
+      "question": "Com s'anomena habitualment la lletra 'v' per diferenciar-la de la 'b'?",
+      "options": [
+        "Ve alta",
+        "Ve curta",
+        "Ve petita",
+        "Ve baixa"
+      ],
+      "correctAnswer": 3,
+      "explanation": "En general, la lletra b s’anomena be i la v, ve baixa. (Fuente: Página 5, Sección: 1.1. Les lletres)"
+    },
+    {
+      "question": "Quina lletra de l'alfabet català no representa cap so?",
+      "options": [
+        "La ce (c)",
+        "La hac (h)",
+        "La essa (s)",
+        "La jota (j)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "La hac (h) és una lletra que no representa cap so. (Fuente: Página 5, Sección: 1.1. Les lletres)"
+    },
+    {
+      "question": "Quin és el so de la lletra 'c' quan va en la paraula 'carrer'?",
+      "options": [
+        "[k]",
+        "[s]",
+        "[z]",
+        "[g]"
+      ],
+      "correctAnswer": 0,
+      "explanation": "La lletra c es pronuncia com [k] en paraules com carrer. (Fuente: Página 4, Sección: 1.1. Les lletres)"
+    },
+    {
+      "question": "En quins casos s'anomena la lletra 'i' com 'i llatina'?",
+      "options": [
+        "Sempre que apareix en un text",
+        "Només quan va a final de paraula",
+        "Per diferenciar-la de la i grega (y)",
+        "Quan forma part d'un dígraf"
+      ],
+      "correctAnswer": 2,
+      "explanation": "La lletra i només s’anomena i llatina per diferenciar-la de la i grega (y). (Fuente: Página 6, Sección: 1.1. Les lletres)"
+    },
+    {
+      "question": "Quines vocals poden portar dièresi (¨) en català?",
+      "options": [
+        "Totes les vocals",
+        "La a i la e",
+        "La i i la u",
+        "Només la o"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Dues vocals (la i i la u) poden portar dièresi. (Fuente: Página 6, Sección: 1.3. Les vocals modificades)"
+    },
+    {
+      "question": "On se situa la 'ce trencada' (ç) en una llista ordenada alfabèticament?",
+      "options": [
+        "Abans de la c",
+        "Després de la c",
+        "Al final de l'alfabet",
+        "Entre la s i la t"
+      ],
+      "correctAnswer": 1,
+      "explanation": "En una llista ordenada alfabèticament, la ç va després de la c. (Fuente: Página 6, Sección: 1.4. Les consonants modificades)"
+    },
+    {
+      "question": "Com s'anomena el signe ortogràfic que forma la 'l·l'?",
+      "options": [
+        "Punt final",
+        "Accent obert",
+        "Dièresi",
+        "Punt volat"
+      ],
+      "correctAnswer": 3,
+      "explanation": "La ela geminada (l·l) es considera modificada per un signe anomenat punt volat. (Fuente: Página 6 i 7, Sección: 1.4. Les consonants modificades)"
+    },
+    {
+      "question": "Quina paraula trobaràs primer en un diccionari català?",
+      "options": [
+        "Cel·la",
+        "Cella",
+        "Cèl·lula",
+        "Ceba"
+      ],
+      "correctAnswer": 1,
+      "explanation": "En el diccionari trobaràs primer cella i després cel·la (la paraula amb ela geminada va després de la doble ela). (Fuente: Página 7, Sección: 1.4. Les consonants modificades)"
+    },
+    {
+      "question": "Què és un dígraf?",
+      "options": [
+        "Una lletra amb accent",
+        "Dues lletres que representen un sol so",
+        "Una síl·laba sense vocal",
+        "Una lletra que no es pronuncia"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Els dígrafs són grups de dues lletres que representen un sol so. (Fuente: Página 7, Sección: 1.5. Els dígrafs)"
+    },
+    {
+      "question": "Quin dels següents és un dígraf fix?",
+      "options": [
+        "gu",
+        "qu",
+        "ny",
+        "ix"
+      ],
+      "correctAnswer": 2,
+      "explanation": "El grup ny és un dígraf fix que representa el so [ɲ]. (Fuente: Página 7, Sección: 1.6. Els dígrafs fixos)"
+    },
+    {
+      "question": "Quin so representa el dígraf 'tx' a la paraula 'dutxa'?",
+      "options": [
+        "[ʃ]",
+        "[s]",
+        "[ʧ]",
+        "[z]"
+      ],
+      "correctAnswer": 2,
+      "explanation": "El dígraf tx representa el so [ʧ]. (Fuente: Página 7, Sección: 1.6. Els dígrafs fixos)"
+    },
+    {
+      "question": "Quan funciona el grup 'gu' com a dígraf?",
+      "options": [
+        "Sempre, en qualsevol posició",
+        "Davant de 'a' i 'o'",
+        "A final de paraula",
+        "Davant de 'e' i 'i'"
+      ],
+      "correctAnswer": 3,
+      "explanation": "El grup gu funciona com a dígraf davant de e i i (ex: guerra, guitarra). (Fuente: Página 8, Sección: 1.7. Els dígrafs ocasionals)"
+    },
+    {
+      "question": "Quin so fa el grup 'ix' quan va darrere de vocal (ex: 'caixa')?",
+      "options": [
+        "[ks]",
+        "[ʃ]",
+        "[s]",
+        "[gz]"
+      ],
+      "correctAnswer": 1,
+      "explanation": "El grup ix darrere de vocal representa el so [ʃ]. (Fuente: Página 8, Sección: 1.7. Els dígrafs ocasionals)"
+    },
+    {
+      "question": "Quina és la condició mínima perquè hi hagi una síl·laba?",
+      "options": [
+        "Que tingui una consonant",
+        "Que tingui, com a mínim, una vocal",
+        "Que tingui dues lletres",
+        "Que porti accent"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Perquè hi hagi una síl·laba hi ha d’haver, com a mínim, una vocal. (Fuente: Página 8, Sección: 2. La síl·laba)"
+    },
+    {
+      "question": "Com s'anomena la síl·laba que es pronuncia amb més intensitat?",
+      "options": [
+        "Síl·laba àtona",
+        "Síl·laba oberta",
+        "Síl·laba tònica",
+        "Síl·laba tancada"
+      ],
+      "correctAnswer": 2,
+      "explanation": "La síl·laba tònica és la que es pronuncia amb més intensitat. (Fuente: Página 8, Sección: 2. La síl·laba)"
+    },
+    {
+      "question": "A la paraula 'contenta', quina és la síl·laba tònica?",
+      "options": [
+        "con-",
+        "-ten-",
+        "-ta",
+        "No en té"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A 'contenta', la e és la vocal tònica; per tant, -ten- és la síl·laba tònica. (Fuente: Página 8, Sección: 2. La síl·laba)"
+    },
+    {
+      "question": "Segons el text de comprensió lectora, on viu normalment la gent a les ciutats de Catalunya?",
+      "options": [
+        "En cases amb jardí",
+        "En pisos",
+        "Als afores",
+        "En masies"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Aquí a Catalunya, i més a les ciutats, la gent viu en pisos. (Fuente: Página 9, Sección: 2.3. Comprensió lectora)"
+    },
+    {
+      "question": "Per què les cases solen ser més cares que els pisos segons el text?",
+      "options": [
+        "Perquè són al centre",
+        "Perquè tenen ascensor",
+        "Perquè són més grans i lluny del centre",
+        "Perquè són més modernes"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Les cases són molt més cares, perquè normalment són més grans i són lluny del centre de la ciutat. (Fuente: Página 9, Sección: 2.3. Comprensió lectora)"
+    },
+    {
+      "question": "Quina de les següents paraules de vocabulari es refereix a una part de la casa per dormir?",
+      "options": [
+        "Pany",
+        "Matalàs",
+        "Paella",
+        "Ganivet"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Dins del lèxic de la casa s'inclou 'Matalàs' (colchón) juntament amb llit i coixí. (Fuente: Página 9, Sección: 2.2. Lèxcic)"
+    },
+    {
+      "question": "Com es diu el signe '´' que trobem a la paraula 'música'?",
+      "options": [
+        "Accent obert",
+        "Dièresi",
+        "Accent tancat",
+        "Punt volat"
+      ],
+      "correctAnswer": 2,
+      "explanation": "L'accent ´ s'anomena accent tancat o agut i es posa en vocals com la ú de música. (Fuente: Página 6, Sección: 1.4. Les consonants modificades/Signes)"
+    },
+    {
+      "question": "El grup 'ig' a final de mot (com 'maig') representa el so:",
+      "options": [
+        "[g]",
+        "[s]",
+        "[i]",
+        "[ʧ]"
+      ],
+      "correctAnswer": 3,
+      "explanation": "El grup ig a final de mot funciona com a dígraf amb el so [ʧ]. (Fuente: Página 8, Sección: 1.7. Els dígrafs ocasionals)"
+    },
+    {
+      "question": "Quina lletra pot representar els sons [ks] o [gz]?",
+      "options": [
+        "La lletra zeta (z)",
+        "La lletra xeix (x)",
+        "La lletra ge (g)",
+        "La lletra essa (s)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "La lletra x (xeix/ics) pot representar els sons [ks] (taxi) o [gz] (exercici). (Fuente: Página 5, Sección: 1.1. Les lletres)"
+    },
+    {
+      "question": "Com s'anomena habitualment la lletra 'x' segons les observacions del text?",
+      "options": [
+        "Xeix",
+        "Xec",
+        "Ics",
+        "Xis"
+      ],
+      "correctAnswer": 2,
+      "explanation": "La lletra x se sol anomenar ics. La denominació xeix és menys freqüent. (Fuente: Página 6, Sección: 1.1. Les lletres)"
+    },
+    {
+      "question": "Quin d'aquests elements pertany al lèxic de la cuina?",
+      "options": [
+        "Cullera",
+        "Matalàs",
+        "Sofà",
+        "Jardí"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A la secció de lèxic, 'Cullera' apareix a la llista d'estris de cuina (paella, ganivet, forquilla). (Fuente: Página 9, Sección: 2.2. Lèxcic)"
+    },
+    {
+      "question": "Quantes síl·labes tòniques té una paraula de més d'una síl·laba?",
+      "options": [
+        "Dues",
+        "Totes",
+        "Cap",
+        "Una"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Totes les paraules de més d’una síl·laba tenen una síl·laba tònica, que és la que es pronuncia amb més intensitat. (Fuente: Página 8, Sección: 2. La síl·laba)"
+    },
+    {
+      "question": "Quin so representa el dígraf 'tz' a la paraula 'dotzena'?",
+      "options": [
+        "[dz]",
+        "[ts]",
+        "[z]",
+        "[s]"
+      ],
+      "correctAnswer": 0,
+      "explanation": "El dígraf tz representa el so [ʣ]. (Fuente: Página 7, Sección: 1.6. Els dígrafs fixos)"
+    },
+    {
+      "question": "Quina lletra es pot anomenar 'be alta'?",
+      "options": [
+        "La lletra v",
+        "La lletra b",
+        "La lletra p",
+        "La lletra d"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Només afegim l’adjectiu alta quan volem distingir clarament entre b i v. (Fuente: Página 5, Sección: 1.1. Les lletres)"
+    },
+    {
+      "question": "On apareix normalment la lletra 'y' (i grega) en català?",
+      "options": [
+        "A l'inici de totes les preguntes",
+        "Només en el dígraf 'ny' o paraules estrangeres",
+        "Davant de qualsevol vocal",
+        "Sempre al final de paraula"
+      ],
+      "correctAnswer": 1,
+      "explanation": "La i grega (y) en català només apareix en el dígraf ny o en paraules que provenen d’altres llengües. (Fuente: Página 6, Sección: 1.1. Les lletres)"
+    },
+    {
+      "question": "Què significa l'accent '`' a la paraula 'àpat'?",
+      "options": [
+        "Accent tancat",
+        "Accent agut",
+        "Accent obert",
+        "Dièresi"
+      ],
+      "correctAnswer": 2,
+      "explanation": "L'accent ` s'anomena accent obert o accent greu. (Fuente: Página 6, Sección: 1.4. Les consonants modificades/Signes)"
+    }
+  ]
+}

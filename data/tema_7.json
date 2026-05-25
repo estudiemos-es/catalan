@@ -1,0 +1,335 @@
+{
+  "title": "CATALÀ - UNITAT 7: L'ORACIÓ I",
+  "items": [
+    {
+      "question": "Segons el text, quina és la condició perquè una intervenció en una conversa es consideri una oració?",
+      "options": [
+        "Que contingui obligatòriament un subjecte explícit i un predicat.",
+        "Que tingui sentit complet, independència i entonació pròpia.",
+        "Que estigui formada per un mínim de cinc paraules.",
+        "Que utilitzi sempre el mode indicatiu en la seva forma verbal."
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'oració es defineix com una unitat de comunicació amb sentit complet, que funciona independentment i té entonació pròpia. (Fuente: Página 3, Sección: 1. L’oració)"
+    },
+    {
+      "question": "Quin és l'element necessari, ja sigui de forma explícita o implícita, perquè hi hagi una oració?",
+      "options": [
+        "L'adverbi de temps.",
+        "El complement directe.",
+        "El verb.",
+        "L'adjectiu qualificatiu."
+      ],
+      "correctAnswer": 2,
+      "explanation": "El verb és l'element necessari des del punt de vista gramatical i es considera el nucli de l'oració. (Fuente: Página 3, Sección: 1. L’oració)"
+    },
+    {
+      "question": "Com es defineix el subjecte d'una oració?",
+      "options": [
+        "És la part de l'oració de la qual es diu alguna cosa.",
+        "És tot allò que es diu sobre una acció o estat.",
+        "És la paraula que sempre va al final de la frase.",
+        "És el complement que indica el lloc de l'acció."
+      ],
+      "correctAnswer": 0,
+      "explanation": "El subjecte és la part de l'oració de la qual es diu alguna cosa, mentre que el predicat és el que es diu del subjecte. (Fuente: Página 4, Sección: 2. El subjecte i el predicat)"
+    },
+    {
+      "question": "Què estableix la concordança entre el nucli del subjecte i el nucli del predicat?",
+      "options": [
+        "Una relació basada només en el gènere.",
+        "Una relació de nombre i persona.",
+        "Una relació d'ordre alfabètic.",
+        "Una relació basada en el tipus de complement."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El nucli del predicat (verb) estableix una relació de concordança en nombre i persona amb el nucli del subjecte. (Fuente: Página 4, Sección: 2. El subjecte i el predicat)"
+    },
+    {
+      "question": "Quan s'anomena un subjecte com a 'el·líptic'?",
+      "options": [
+        "Quan el subjecte és un nom propi molt llarg.",
+        "Quan no apareix explícitament perquè s'entén pel context.",
+        "Quan el subjecte apareix duplicat a l'oració.",
+        "Quan el subjecte és un pronom personal de primera persona."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El subjecte que no apareix explícitament perquè es pot entendre pel context lingüístic o situacional s'anomena el·líptic. (Fuente: Página 4, Sección: 2. 1. La concordança)"
+    },
+    {
+      "question": "En quina situació és explícit un pronom personal en funció de subjecte?",
+      "options": [
+        "Sempre que hi hagi un verb en tercera persona.",
+        "Només en oracions interrogatives.",
+        "Quan es vol realçar la identitat o indicar contrast.",
+        "Mai pot ser explícit en català."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Un pronom personal subjecte només és explícit per realçar la identitat del subjecte o marcar contrast amb altres. (Fuente: Página 4, Sección: 2. 1. La concordança)"
+    },
+    {
+      "question": "Què determina el nucli d'un sintagma?",
+      "options": [
+        "L'ordre de les paraules al final de la frase.",
+        "Les paraules que el poden acompanyar i la seva funció.",
+        "Només el nombre de lletres de la paraula principal.",
+        "Si l'oració és afirmativa o negativa."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El nucli determina les paraules que el poden acompanyar i la funció que el sintagma exerceix. (Fuente: Página 5, Sección: 3. Els sintagmes)"
+    },
+    {
+      "question": "Com s'anomena el sintagma que té un nom com a nucli?",
+      "options": [
+        "Sintagma verbal.",
+        "Sintagma adjectival.",
+        "Sintagma nominal.",
+        "Sintagma preposicional."
+      ],
+      "correctAnswer": 2,
+      "explanation": "El nom dels diferents tipus de sintagmes depèn de la categoria gramatical del seu nucli; si és un nom, és sintagma nominal. (Fuente: Página 5, Sección: 3. 1. El sintagma nominal)"
+    },
+    {
+      "question": "On se situen generalment els determinants en un sintagma nominal?",
+      "options": [
+        "Sempre al final de l'oració.",
+        "Generalment al davant del nom.",
+        "Darrere dels complements adjectivals.",
+        "Entre el nom i l'adjectiu."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El nucli d'un sintagma nominal pot portar determinants, generalment al davant del nom. (Fuente: Página 5, Sección: 3. 1. El sintagma nominal)"
+    },
+    {
+      "question": "Quina funció pot realitzar un sintagma nominal segons els exemples del text?",
+      "options": [
+        "Funció de nexe coordinant.",
+        "Funció d'adverbi de quantitat.",
+        "Funció d'atribut.",
+        "Funció de conjunció subordinada."
+      ],
+      "correctAnswer": 2,
+      "explanation": "El sintagma nominal pot fer les funcions de subjecte, complement directe i atribut. (Fuente: Página 6, Sección: 3. 1. El sintagma nominal)"
+    },
+    {
+      "question": "Quin és el nucli d'un sintagma verbal?",
+      "options": [
+        "Un adverbi de mode.",
+        "Una forma verbal conjugada.",
+        "Una preposició de lloc.",
+        "Un pronom feble."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El sintagma verbal és el que té per nucli una forma verbal conjugada. (Fuente: Página 6, Sección: 3. 2. El sintagma verbal)"
+    },
+    {
+      "question": "Quina part de l'oració és sempre el sintagma verbal?",
+      "options": [
+        "El subjecte.",
+        "El complement indirecte.",
+        "El predicat.",
+        "El nucli nominal."
+      ],
+      "correctAnswer": 2,
+      "explanation": "El text afirma categòricament que el sintagma verbal sempre és el predicat d'una oració. (Fuente: Página 6, Sección: 3. 2. El sintagma verbal)"
+    },
+    {
+      "question": "Quina d'aquestes expressions s'utilitza per expressar un gust negatiu o rebuig?",
+      "options": [
+        "Em fa il·lusió.",
+        "Em fascina.",
+        "Em fa mandra.",
+        "M'apassiona."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Dins de la llista per expressar gustos, 'em fa mandra' s'inclou com una expressió de desgana o gust negatiu. (Fuente: Página 6, Sección: 4. 1. 1. Expressar gustos)"
+    },
+    {
+      "question": "Quina expressió és sinònima de 'no m'agrada gens' segons la llista de gustos?",
+      "options": [
+        "M'atreu.",
+        "No suporto.",
+        "Em diverteix.",
+        "Em distreu."
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'expressió 'no suporto' s'utilitza per indicar un gust fortament negatiu. (Fuente: Página 6, Sección: 4. 1. 1. Expressar gustos)"
+    },
+    {
+      "question": "Com es pot expressar una preferència entre dues opcions?",
+      "options": [
+        "M'estimo més... que...",
+        "Em molesta... però...",
+        "Què et sembla si...?",
+        "T'animes a...?"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Per expressar preferències s'utilitza l'estructura 'm'estimo més... que...'. (Fuente: Página 7, Sección: 4. 1. 2. Expressar preferències)"
+    },
+    {
+      "question": "Quina d'aquestes frases serveix per fer una proposta?",
+      "options": [
+        "Em sap greu, ja tinc plans.",
+        "Et ve de gust anar a caminar?",
+        "Prefereixo el te al cafè.",
+        "M'encanta la cuina italiana."
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'expressió 'Et ve de gust...?' s'utilitza per fer propostes. (Fuente: Página 7, Sección: 4. 1. 3. Fer propostes)"
+    },
+    {
+      "question": "Quina fórmula es pot fer servir per fer una proposta de manera interrogativa?",
+      "options": [
+        "No aguanto que...",
+        "Si he de triar, trio...",
+        "Per què no...?",
+        "Em va millor..."
+      ],
+      "correctAnswer": 2,
+      "explanation": "'Per què no...?' és una de les estructures llistades per fer propostes. (Fuente: Página 7, Sección: 4. 1. 3. Fer propostes)"
+    },
+    {
+      "question": "Quina d'aquestes és una forma educada de rebutjar una proposta?",
+      "options": [
+        "M'encanta la proposta.",
+        "Potser un altre dia.",
+        "Cap problema.",
+        "D'acord."
+      ],
+      "correctAnswer": 1,
+      "explanation": "'Potser un altre dia' es llista com una forma de rebutjar propostes amb educació. (Fuente: Página 8, Sección: 4. 1. 4. Acceptar i rebutjar propostes)"
+    },
+    {
+      "question": "Quin és l'exemple d'ús per a l'expressió 'm'encanta' a la fitxa de vocabulari?",
+      "options": [
+        "M'encanta la cuina italiana.",
+        "M'encanta anar a la platja.",
+        "M'encanta el te abans que el cafè.",
+        "M'encanta caminar per la muntanya."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A la fitxa de vocabulari, l'exemple per 'm'encanta' és 'M'encanta la cuina italiana'. (Fuente: Página 8, Sección: 5. Fitxa de vocabulari)"
+    },
+    {
+      "question": "Segons la fitxa de vocabulari, quina és una expressió per acceptar propostes?",
+      "options": [
+        "Em sap greu.",
+        "Ho sento.",
+        "Bona idea.",
+        "No em ve gaire de gust."
+      ],
+      "correctAnswer": 2,
+      "explanation": "'Bona idea' s'inclou a la categoria d'acceptar propostes. (Fuente: Página 8, Sección: 5. Fitxa de vocabulari)"
+    },
+    {
+      "question": "En la frase 'El tren cap a Amposta surt a les tres', quin és el nucli del subjecte?",
+      "options": [
+        "Amposta.",
+        "Tren.",
+        "Surt.",
+        "Tres."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El nucli del subjecte 'el tren cap a Amposta' és el nom 'tren'. (Fuente: Página 4, Sección: 2. 1. La concordança)"
+    },
+    {
+      "question": "Dins d'un sintagma nominal, on se solen col·locar els complements?",
+      "options": [
+        "Davant del determinant.",
+        "Normalment darrere del nom.",
+        "Sempre al final de l'oració.",
+        "Substituint al nucli."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El nucli d'un sintagma nominal pot portar complements, normalment al darrere del nom. (Fuente: Página 5, Sección: 3. 1. El sintagma nominal)"
+    },
+    {
+      "question": "Quina funció fa 'tots els espaguetis' a la frase 'T'has menjat tots els espaguetis?'?",
+      "options": [
+        "Subjecte.",
+        "Atribut.",
+        "Complement directe.",
+        "Sintagma verbal."
+      ],
+      "correctAnswer": 2,
+      "explanation": "L'exemple indica que 'tots els espaguetis' fa la funció de complement directe. (Fuente: Página 6, Sección: 3. 1. El sintagma nominal)"
+    },
+    {
+      "question": "Quina paraula s'utilitza per completar la frase '________ la música clàssica, és molt relaxant' a l'exercici 1?",
+      "options": [
+        "No suporto.",
+        "M'encanta.",
+        "Potser un altre dia.",
+        "Prefereixo."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Basant-se en el context de relaxació, la paraula adequada de l'exercici és 'm'encanta'. (Fuente: Página 9, Sección: 6. Posa’t a prova)"
+    },
+    {
+      "question": "A l'expressió 'Em decanto per viatjar en tren', què s'està expressant?",
+      "options": [
+        "Una proposta.",
+        "Un rebuig educat.",
+        "Una preferència.",
+        "Un sentiment de molèstia."
+      ],
+      "correctAnswer": 2,
+      "explanation": "'Em decanto per...' és una expressió utilitzada per expressar preferències. (Fuente: Página 7, Sección: 4. 1. 2. Expressar preferències)"
+    },
+    {
+      "question": "A la frase 'Necessito diners per pagar el lloguer', quin tipus de sintagma és 'Necessito diners per pagar el lloguer'?",
+      "options": [
+        "Sintagma nominal.",
+        "Sintagma verbal.",
+        "Sintagma adjectival.",
+        "Sintagma preposicional."
+      ],
+      "correctAnswer": 1,
+      "explanation": "És un sintagma verbal perquè té com a nucli el verb 'necessito'. (Fuente: Página 6, Sección: 3. 2. El sintagma verbal)"
+    },
+    {
+      "question": "En el diàleg model, quina proposta fa la Clara al Jordi?",
+      "options": [
+        "Anar a sopar fora.",
+        "Anar al cinema el cap de setmana.",
+        "Fer un cafè després de classe.",
+        "Organitzar una sortida de grup."
+      ],
+      "correctAnswer": 1,
+      "explanation": "La Clara pregunta: 'Et ve de gust anar al cinema aquest cap de setmana?'. (Fuente: Página 9, Sección: 3. Diàleg model)"
+    },
+    {
+      "question": "Quin tipus de pel·lícules prefereix el Jordi segons el diàleg?",
+      "options": [
+        "Comèdies romàntiques.",
+        "Pel·lícules de terror.",
+        "Pel·lícules d'acció.",
+        "Documentals de viatges."
+      ],
+      "correctAnswer": 2,
+      "explanation": "El Jordi diu: 'Prefereixo les pel·lícules d’acció'. (Fuente: Página 9, Sección: 3. Diàleg model)"
+    },
+    {
+      "question": "Quina informació ens dóna una forma verbal conjugada?",
+      "options": [
+        "El gènere i el cas gramatical.",
+        "Només el significat del diccionari.",
+        "Persona, nombre, temps i mode.",
+        "L'ordre del subjecte a la frase."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Una forma verbal conjugada informa de la persona, el nombre, el temps i el mode del verb. (Fuente: Página 3, Sección: 1. L’oració)"
+    },
+    {
+      "question": "A la frase 'La maleta blava de la Sandra', quin és el determinant?",
+      "options": [
+        "Maleta.",
+        "Blava.",
+        "La.",
+        "Sandra."
+      ],
+      "correctAnswer": 2,
+      "explanation": "En l'exemple, s'especifica que 'la' és l'article definit que actua com a determinant. (Fuente: Página 5, Sección: 3. 1. El sintagma nominal)"
+    }
+  ]
+}

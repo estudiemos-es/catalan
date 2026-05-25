@@ -1,0 +1,335 @@
+{
+  "title": "CATALÀ - Els determinants i pronoms",
+  "items": [
+    {
+      "question": "Quina és la definició de 'determinant' segons el text?",
+      "options": [
+        "Paraules que substitueixen el nom per evitar la seva repetició.",
+        "Paraules que acompanyen el nom i el determinen sense qualificar-lo.",
+        "Elements que qualifiquen el nom aportant característiques físiques.",
+        "Paraules que indiquen només la quantitat exacta d'un objecte."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Els determinants acompanyen el nom per complementar-lo o especificar-lo sense qualificar-lo. (Fuente: Página 3, Sección: 1. Els determinants)"
+    },
+    {
+      "question": "Quan s'apostrofa l'article definit singular davant d'un nom femení?",
+      "options": [
+        "Sempre que el nom comenci amb vocal o hac.",
+        "Només quan el nom comença amb 'a' o 'e'.",
+        "Sempre que comenci amb vocal, excepte davant de 'i' o 'u' àtones.",
+        "Mai s'apostrofa l'article femení, només el masculí."
+      ],
+      "correctAnswer": 2,
+      "explanation": "L'article no s'apostrofa davant de noms femenins que comencen amb i o u àtones. (Fuente: Página 5, Sección: 1. 1. 1. Els articles definits)"
+    },
+    {
+      "question": "Quin d'aquests noms de països porta obligatòriament l'article definit segons els exemples del text?",
+      "options": [
+        "França",
+        "Itàlia",
+        "El Japó",
+        "Alemanya"
+      ],
+      "correctAnswer": 2,
+      "explanation": "El Japó apareix a la taula de noms de lloc que van amb l'article definit. (Fuente: Página 6, Sección: 1. 1. 1. Els articles definits)"
+    },
+    {
+      "question": "Quin és l'article personal correcte per a un nom d'home que comença amb consonant com 'Pere'?",
+      "options": [
+        "En / El",
+        "Na",
+        "L'",
+        "Es"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Davant de nom d'home començat amb consonant s'usa 'en' o 'el'. (Fuente: Página 7, Sección: 1. 1. 3. Els articles personals)"
+    },
+    {
+      "question": "Quan s'utilitza el demostratiu 'aquesta'?",
+      "options": [
+        "Quan l'objecte és lluny de qui parla però a prop de qui escolta.",
+        "Quan l'objecte és a prop de qui parla o escolta.",
+        "Només per referir-se a moments del passat llunyà.",
+        "Quan volem indicar una distància mitjana."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El demostratiu 'aquesta' s'usa quan l'element és a prop de qui parla o escolta. (Fuente: Página 8, Sección: 1. 2. Els demostratius)"
+    },
+    {
+      "question": "Quina característica tenen els possessius 'nostres' i 'vostres' en plural?",
+      "options": [
+        "Canvien de forma segons si el nom és masculí o femení.",
+        "Són invariables pel que fa al gènere en plural.",
+        "Sempre s'escriuen amb una 's' final muda.",
+        "Només es poden utilitzar amb noms de persones."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Nostres i vostres són invariables pel que fa al gènere en plural, distingint-se per l'article (els/les). (Fuente: Página 9, Sección: 1. 3. Els possessius)"
+    },
+    {
+      "question": "Com s'expressa la possessió d'un habitatge de forma habitual en català?",
+      "options": [
+        "Usant 'el meu pis' sempre.",
+        "Usant l'expressió 'casa' + possessiu.",
+        "Dient 'el domicili de mi'.",
+        "Usant 'la meva llar' obligatòriament."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Fem servir l’expressió casa + possessiu per referir-nos a l’habitatge on viu algú. (Fuente: Página 10, Sección: 1. 3. Els possessius)"
+    },
+    {
+      "question": "Quina és la regla general per a l'ús del guionet en els numerals segons el text?",
+      "options": [
+        "Es posa entre les unitats i les desenes, i entre les unitats i les centenes (DUC).",
+        "Es posa només en els nombres acabats en 'u'.",
+        "Es posa entre el miler i la centena sempre.",
+        "Només s'utilitza del número 10 al 20."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Cal posar guionet entre les desenes i les unitats, i entre les unitats i les centenes seguint la paraula 'duc'. (Fuente: Página 11, Sección: 1. 4. 1. Els numerals cardinals)"
+    },
+    {
+      "question": "Com es diu el número 1 quan ens referim al nom del número i no a una quantitat?",
+      "options": [
+        "Un",
+        "Una",
+        "U",
+        "Primer"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Per fer referència al nombre o al número 1, diem 'u'. (Fuente: Página 11, Sección: 1. 4. 1. Els numerals cardinals)"
+    },
+    {
+      "question": "A partir de quin número els ordinals es formen habitualment amb les terminacions -è, -ena, -ens, -enes?",
+      "options": [
+        "A partir de l'1.",
+        "A partir del 5.",
+        "Només per al número 10.",
+        "A partir del 100."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A partir de 5, els ordinals es formen afegint les terminacions -è, -ena, -ens, -enes al cardinal. (Fuente: Página 14, Sección: 1. 4. 2. Els numerals ordinals)"
+    },
+    {
+      "question": "Quins són els pronoms personals de segona persona en singular?",
+      "options": [
+        "Jo i mi",
+        "Ell i ella",
+        "Tu i vostè",
+        "Nosaltres"
+      ],
+      "correctAnswer": 2,
+      "explanation": "La segona persona, en singular, és tu o vostè. (Fuente: Página 15, Sección: 1. 5. 2. La síl·laba / Pronoms personals)"
+    },
+    {
+      "question": "A qui es refereixen els pronoms personals forts de tercera persona?",
+      "options": [
+        "Sempre a coses inanimades.",
+        "A qui parla i qui escolta.",
+        "A persones o éssers animats.",
+        "Només a conceptes abstractes."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Els pronoms personals forts de tercera persona sempre es refereixen a persones o a éssers animats. (Fuente: Página 15, Sección: 1. 5. 2. La síl·laba)"
+    },
+    {
+      "question": "Quina forma pren el pronom 'jo' després d'una preposició?",
+      "options": [
+        "Seu",
+        "Mi",
+        "M'",
+        "Me"
+      ],
+      "correctAnswer": 1,
+      "explanation": "El pronom jo pren la forma mi després de preposició. (Fuente: Página 16, Sección: 1. 5. 2. La síl·laba)"
+    },
+    {
+      "question": "Per què s'usen 'vostè' o 'vostès' amb verbs en tercera persona?",
+      "options": [
+        "Perquè gramaticalment equivalen a la segona persona però el seu origen és de tercera.",
+        "Perquè s'usen només quan la persona no hi és present.",
+        "Perquè així ho indica la taula de pronoms forts on apareixen al costat d'ell/ella.",
+        "Perquè són formes invariables que no tenen plural."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Els verbs i pronoms relacionats amb vostè han d'aparèixer en tercera persona, per això a la taula apareixen al costat d'ell/ella. (Fuente: Página 17, Sección: 1. 5. 2. La síl·laba)"
+    },
+    {
+      "question": "On es col·loquen els pronoms febles respecte a un infinitiu?",
+      "options": [
+        "Sempre abans de l'infinitiu.",
+        "Després de l'infinitiu.",
+        "Entremig de l'arrel i la terminació.",
+        "L'infinitiu no pot portar pronoms febles."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Els pronoms febles van després d'infinitiu, gerundi o imperatiu. (Fuente: Página 18, Sección: 1. 6. Els pronoms febles)"
+    },
+    {
+      "question": "Com s'uneixen els pronoms febles quan van després del verb si aquest acaba en consonant?",
+      "options": [
+        "Amb un apòstrof.",
+        "Amb un guionet.",
+        "S'escriuen tot junt com una sola paraula.",
+        "S'escriuen separats per un espai."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Després del verb, els pronoms febles s'escriuen separats amb un guionet (-) si la forma verbal acaba en consonant o -u. (Fuente: Página 18, Sección: 1. 6. Els pronoms febles)"
+    },
+    {
+      "question": "Quina és la forma reduïda del pronom 'em' després d'una vocal que no sigui 'u'?",
+      "options": [
+        "-me",
+        "m'",
+        "'m",
+        "me"
+      ],
+      "correctAnswer": 2,
+      "explanation": "La forma reduïda de 'em' és ''m' (ex: expliqui'm). (Fuente: Página 19, Sección: 1. 6. Els pronoms febles)"
+    },
+    {
+      "question": "Quin pronom feble s'usa per a la tercera persona de complement directe (CD) masculí singular davant d'una vocal?",
+      "options": [
+        "l'",
+        "el",
+        "lo",
+        "en"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Per al masculí singular CD davant de vocal o h s'usa la forma elidida 'l''. (Fuente: Página 19, Sección: 1. 6. Els pronoms febles)"
+    },
+    {
+      "question": "Quin pronom feble és invariable en gènere i nombre?",
+      "options": [
+        "El",
+        "Ho",
+        "Les",
+        "La"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Els pronoms en, ho i hi no tenen marques de gènere ni de nombre. (Fuente: Página 21, Sección: 1. 6. Els pronoms febles)"
+    },
+    {
+      "question": "Quin pronom s'utilitza per fer referència a un complement circumstancial de lloc?",
+      "options": [
+        "En",
+        "Ho",
+        "Hi",
+        "Li"
+      ],
+      "correctAnswer": 2,
+      "explanation": "El pronom 'hi' pot realitzar la funció de complement circumstancial de lloc. (Fuente: Página 21, Sección: 1. 6. Els pronoms febles)"
+    },
+    {
+      "question": "Quin d'aquests determinants pot funcionar com a pronom però també introduir una exclamació?",
+      "options": [
+        "Quin",
+        "Com",
+        "Aquest",
+        "La"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Quin pot funcionar com a determinant i com a pronom en oracions interrogatives i exclamatives. (Fuente: Página 22, Sección: 1. 7. Els pronoms interrogatius i exclamatius)"
+    },
+    {
+      "question": "Per a què serveix 'quant' en una oració exclamativa?",
+      "options": [
+        "Per preguntar el preu de les coses.",
+        "Per indicar que hi ha una gran quantitat d'alguna cosa.",
+        "Per expressar un dubte sobre el temps.",
+        "Per identificar una persona en un grup."
+      ],
+      "correctAnswer": 1,
+      "explanation": "En oracions exclamatives, fem servir quant per indicar que d’una cosa, n’hi ha molta quantitat. (Fuente: Página 22, Sección: 1. 7. Els pronoms interrogatius i exclamatius)"
+    },
+    {
+      "question": "Quin d'aquests verbs és útil per donar informació en un context laboral?",
+      "options": [
+        "Menjar",
+        "Caminar",
+        "Notificar",
+        "Dormir"
+      ],
+      "correctAnswer": 2,
+      "explanation": "El verb 'notificar' apareix a la llista de verbs útils per donar informació. (Fuente: Página 23, Sección: 2. 1. Donar informació)"
+    },
+    {
+      "question": "Quina expressió s'utilitza per expressar una opinió personal segons el text?",
+      "options": [
+        "És veritat que...",
+        "Trobo que...",
+        "Has de saber que...",
+        "Diu la gent que..."
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'expressió 'Trobo que...' s'inclou com una forma d'expressar opinions. (Fuente: Página 23, Sección: 2. 1. 1. Expressar opinions)"
+    },
+    {
+      "question": "Quin és un exemple de modificador d'opinió segons el document?",
+      "options": [
+        "Ràpidament",
+        "Sincerament",
+        "Molt",
+        "Ahir"
+      ],
+      "correctAnswer": 1,
+      "explanation": "'Sincerament' és llistat com un adverbi/modificador d'opinió. (Fuente: Página 23, Sección: 2. 1. 1. Expressar opinions)"
+    },
+    {
+      "question": "Com es demana l'opinió a una altra persona de forma directa?",
+      "options": [
+        "Què en penses?",
+        "Jo crec que sí.",
+        "Sincerament, no.",
+        "D'acord."
+      ],
+      "correctAnswer": 0,
+      "explanation": "'Què en penses?' és una expressió per demanar l'opinió o informació a altres. (Fuente: Página 24, Sección: 2. 1. 2. Demanar l’opinió o informació a altres)"
+    },
+    {
+      "question": "Quina frase s'utilitza per mostrar desacord amb cortesia?",
+      "options": [
+        "Estàs equivocat.",
+        "No m'agrada gens.",
+        "Entenc el teu punt, però...",
+        "Això és impossible."
+      ],
+      "correctAnswer": 2,
+      "explanation": "'Entenc el teu punt, però...' és una expressió de desacord amb cortesia. (Fuente: Página 24, Sección: 2. 1. 3. Mostrar acord / desacord)"
+    },
+    {
+      "question": "Quin element forma part del context laboral habitual esmentat al text?",
+      "options": [
+        "Vacances d'estiu",
+        "Tasques pendents",
+        "Cuina casolana",
+        " Esports d'equip"
+      ],
+      "correctAnswer": 1,
+      "explanation": "'Tasques pendents' s'inclou dins de la secció de context laboral habitual. (Fuente: Página 25, Sección: 2. 1. 4. Context laboral habitual)"
+    },
+    {
+      "question": "Quina és la funció de 'quin' en l'oració 'Quin dia és el teu aniversari?'?",
+      "options": [
+        "Preguntar per la quantitat de dies.",
+        "Preguntar per un element concret d'un conjunt.",
+        "Expressar sorpresa pel dia.",
+        "Substituir el nom 'aniversari'."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Fem servir quin per preguntar sobre un o uns quants elements que formen part d'un conjunt. (Fuente: Página 22, Sección: 1. 7. Els pronoms interrogatius i exclamatius)"
+    },
+    {
+      "question": "Què significa 'primer' quan s'utilitza com a adverbi?",
+      "options": [
+        "Després",
+        "Abans",
+        "Molt",
+        "Mai"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Primer també pot ser un adverbi. En aquest cas, significa 'abans'. (Fuente: Página 15, Sección: 1. 4. 2. Els numerals ordinals)"
+    }
+  ]
+}

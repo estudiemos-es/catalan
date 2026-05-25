@@ -1,0 +1,335 @@
+{
+  "title": "CATALÀ - UNITAT 8: L'ORACIÓ II",
+  "items": [
+    {
+      "question": "Com es defineix una oració simple?",
+      "options": [
+        "L'oració que té un sol predicat.",
+        "L'oració que no té subjecte explícit.",
+        "L'oració que té més d'un predicat.",
+        "L'oració que utilitza només verbs intransitius."
+      ],
+      "correctAnswer": 0,
+      "explanation": "L'oració simple és la que té un sol predicat segons la definició del text. (Fuente: Página 3, Sección: Els tipus d’oració)"
+    },
+    {
+      "question": "Quin element sol relacionar les oracions compostes?",
+      "options": [
+        "Només punts i comes.",
+        "Conjuncions, locucions conjuntives o pronoms.",
+        "Adverbis de lloc i temps.",
+        "Exclusivament signes d'interrogació."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Generalment, les oracions compostes estan relacionades mitjançant conjuncions, locucions conjuntives o pronoms. (Fuente: Página 3, Sección: Els tipus d’oració)"
+    },
+    {
+      "question": "Què determina la modalitat d'una oració?",
+      "options": [
+        "La quantitat de complements directes.",
+        "La intenció i l'actitud de la persona que emet el missatge.",
+        "Si el verb és transitiu o intransitiu.",
+        "L'absència total de subjecte gramatical."
+      ],
+      "correctAnswer": 1,
+      "explanation": "La modalitat és la manera com es transmet un missatge segons la intenció i l’actitud de la persona que l’emet. (Fuente: Página 4, Sección: Les oracions segons la modalitat)"
+    },
+    {
+      "question": "Com s'anomenen les oracions interrogatives que es poden respondre amb 'sí' o 'no'?",
+      "options": [
+        "Interrogatives parcials.",
+        "Interrogatives enunciatives.",
+        "Interrogatives totals.",
+        "Interrogatives exclamatives."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Hi ha dos tipus d’oracions interrogatives: les interrogatives totals, que es poden respondre amb sí o no. (Fuente: Página 4, Sección: La modalitat interrogativa)"
+    },
+    {
+      "question": "Quina característica defineix una oració interrogativa parcial?",
+      "options": [
+        "S'introdueix per un interrogatiu i no es pot respondre amb sí o no.",
+        "Sempre acaba amb un signe d'admiració.",
+        "Només pot tenir un predicat simple.",
+        "Es respon obligatòriament amb un adverbi de negació."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Les interrogatives parcials van introduïdes per un interrogatiu i no es poden respondre amb sí o no. (Fuente: Página 4, Sección: La modalitat interrogativa)"
+    },
+    {
+      "question": "Quin signe s'utilitza en la llengua escrita per caracteritzar les oracions exclamatives?",
+      "options": [
+        "Un interrogant.",
+        "Dos punts.",
+        "Un guionet.",
+        "Un signe d'admiració."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Les oracions exclamatives es caracteritzen per acabar amb un signe d’admiració. (Fuente: Página 4, Sección: La modalitat exclamativa i negativa)"
+    },
+    {
+      "question": "Amb quins elements es marca la modalitat negativa?",
+      "options": [
+        "Amb l'adverbi 'no' o altres paraules amb significat negatiu.",
+        "Només amb el pronom feble 'en'.",
+        "Amb la conjunció 'però'.",
+        "Mitjançant l'ordre invers del subjecte."
+      ],
+      "correctAnswer": 0,
+      "explanation": "La modalitat negativa està marcada per l’adverbi no o altres paraules amb un significat negatiu (sense, mai...). (Fuente: Página 4, Sección: La modalitat exclamativa i negativa)"
+    },
+    {
+      "question": "Per què una oració es considera impersonal?",
+      "options": [
+        "Perquè té més de dos subjectes.",
+        "Perquè no té subjecte o aquest no es coneix o no es vol fer explícit.",
+        "Perquè el verb està en infinitiu sempre.",
+        "Perquè només es refereix a objectes inanimats."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Les oracions impersonals no tenen subjecte perquè, o bé el verb no en pot tenir, o bé no es coneix o no es vol fer explícit. (Fuente: Página 5, Sección: Les oracions impersonals)"
+    },
+    {
+      "question": "En quina persona es conjuga el verb en les oracions amb verbs meteorològics?",
+      "options": [
+        "Primera persona del plural.",
+        "Segona persona del singular.",
+        "Tercera persona del singular.",
+        "Tercera persona del plural."
+      ],
+      "correctAnswer": 2,
+      "explanation": "En oracions amb verbs meteorològics, el verb es conjuga en tercera persona del singular. (Fuente: Página 5, Sección: Oracions amb verbs meteorològics)"
+    },
+    {
+      "question": "Segons la normativa, com s'ha de conjugar el verb 'haver-hi' en oracions impersonals?",
+      "options": [
+        "En tercera persona del plural si el complement és plural.",
+        "En tercera persona del singular.",
+        "En qualsevol persona depenent del context.",
+        "Sempre en primera persona del plural."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Segons la normativa, el verb (haver-hi) només es pot conjugar en tercera persona del singular. (Fuente: Página 5, Sección: Les oracions amb els verbs haver-hi, ser, estar i fer)"
+    },
+    {
+      "question": "Quan els verbs ser, estar o fer formen oracions impersonals?",
+      "options": [
+        "Quan van seguits d'un adjectiu qualificatiu de persona.",
+        "Quan es refereixen a circumstàncies temporals o atmosfèriques.",
+        "Sempre que l'oració sigui interrogativa.",
+        "Quan actuen com a verbs auxiliars de passiva."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Els verbs ser, estar o fer, quan es refereixen a circumstàncies temporals o atmosfèriques, no tenen subjecte... són oracions impersonals. (Fuente: Página 6, Sección: Les oracions amb els verbs haver-hi, ser, estar i fer)"
+    },
+    {
+      "question": "Com es construeix la impersonalitat amb el pronom 'es' i verbs intransitius?",
+      "options": [
+        "El verb apareix en tercera persona del singular.",
+        "El verb concorda amb el complement de lloc.",
+        "El verb apareix en tercera persona del plural.",
+        "El pronom 'es' se substitueix per 'hi'."
+      ],
+      "correctAnswer": 0,
+      "explanation": "En construccions amb verbs intransitius (amb el pronom es), el verb hi apareix en tercera persona del singular. (Fuente: Página 6, Sección: Les oracions amb el pronom es)"
+    },
+    {
+      "question": "Quina és la norma de concordança per a oracions impersonals amb 'es' i verbs transitius?",
+      "options": [
+        "Sempre en singular independentment del sintagma nominal.",
+        "Sempre en plural.",
+        "El verb sol concordar en singular o plural amb el sintagma nominal que el segueix.",
+        "No es permet l'ús de verbs transitius amb 'es'."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Amb verbs transitius, el verb sol aparèixer concordat: en tercera persona del singular si el sintagma nominal és singular i en plural si és plural. (Fuente: Página 6, Sección: Les oracions amb el pronom es)"
+    },
+    {
+      "question": "Què implica l'ús de la tercera persona del plural per expressar impersonalitat (ex: 'Truquen a la porta')?",
+      "options": [
+        "Que el parlant s'inclou en l'acció.",
+        "Que hi ha exactament tres persones realitzant l'acció.",
+        "Que la persona que parla presenta allò que diu sense incloure-s’hi.",
+        "Que és una oració obligatòriament interrogativa."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Amb el verb en tercera persona (del plural), la persona que parla presenta allò que diu sense incloure-s’hi. (Fuente: Página 7, Sección: Altres tipus d’oracions impersonals)"
+    },
+    {
+      "question": "Com es defineixen les oracions coordinades?",
+      "options": [
+        "Oracions que no poden funcionar de manera independent.",
+        "Dues o més oracions que poden funcionar de manera independent i es relacionen mitjançant conjuncions.",
+        "Oracions que només utilitzen el pronom 'en'.",
+        "Oracions que obligatòriament han de tenir el mateix subjecte."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Les oracions coordinades són dues oracions que poden funcionar de manera independent i que estan relacionades per coordinació mitjançant conjuncions. (Fuente: Página 7, Sección: Les oracions coordinades)"
+    },
+    {
+      "question": "Quina és una de les funcions del pronom feble 'hi'?",
+      "options": [
+        "Substituir un complement de lloc.",
+        "Substituir un complement introduït per la preposició 'de'.",
+        "Substituir un complement partitiu.",
+        "Substituir un subjecte explícit."
+      ],
+      "correctAnswer": 0,
+      "explanation": "El pronom “hi” pot fer dues funcions: Substitueix un complement de lloc... (Fuente: Página 8, Sección: El pronom feble “hi”)"
+    },
+    {
+      "question": "A més del lloc, quin altre complement pot substituir el pronom 'hi'?",
+      "options": [
+        "Complements de quantitat.",
+        "Complements introduïts per 'a' o 'en' que no siguin de lloc.",
+        "Complements de possessió.",
+        "Complements de temps absolut."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Substitueix un complement introduït per “a” o “en” (no de lloc). (Fuente: Página 8, Sección: El pronom feble “hi”)"
+    },
+    {
+      "question": "On s'escriuen generalment els pronoms febles respecte al verb?",
+      "options": [
+        "Sempre després del verb.",
+        "Davant del verb (excepte infinitiu, imperatiu o gerundi).",
+        "Entremig de l'arrel i la desinència.",
+        "A l'inici de l'oració, separats per una coma."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Els pronoms febles... s’escriuen davant del verb (o darrere, si el verb va en infinitiu, imperatiu o gerundi). (Fuente: Página 8, Sección: El pronom feble “hi”)"
+    },
+    {
+      "question": "Quina és la funció principal del pronom feble 'en'?",
+      "options": [
+        "Substituir un complement introduït per la preposició 'de'.",
+        "Substituir un complement introduït per 'a'.",
+        "Substituir adverbis de manera.",
+        "Indicar la modalitat exclamativa."
+      ],
+      "correctAnswer": 0,
+      "explanation": "El pronom “en” també té dues funcions bàsiques: Substitueix un complement introduït per “de”. (Fuente: Página 9, Sección: El pronom feble “en”)"
+    },
+    {
+      "question": "En quina situació s'utilitza el pronom 'en' com a partitiu?",
+      "options": [
+        "Quan el complement indica una quantitat.",
+        "Quan volem emfatitzar el subjecte.",
+        "En oracions interrogatives totals.",
+        "Amb verbs meteorològics."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Substitueix un complement partitiu o quantitatiu. Quan el complement indica una quantitat... (Fuente: Página 9, Sección: El pronom feble “en”)"
+    },
+    {
+      "question": "Dins del lèxic de l'entrevista de feina, què significa 'currículum'?",
+      "options": [
+        "Un acord legal entre empresa i treballador.",
+        "Diners que reps per fer una feina.",
+        "Document que resumeix la teva formació i experiència laboral.",
+        "El lloc físic on treballes."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Currículum: Document que resumeix la teva formació i experiència laboral. (Fuente: Página 11, Sección: Posa’t a prova)"
+    },
+    {
+      "question": "Com s'anomena la jornada laboral de 40 hores setmanals aproximadament?",
+      "options": [
+        "Mitja jornada.",
+        "Jornada reduïda.",
+        "Jornada intensiva.",
+        "Jornada completa."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Jornada completa: Treballar 40 hores setmanals, aproximadament. (Fuente: Página 11, Sección: Posa’t a prova)"
+    },
+    {
+      "question": "Quina paraula defineix els diners que rep un treballador per la seva feina?",
+      "options": [
+        "Contracte.",
+        "Sou.",
+        "Candidat.",
+        "Oferta."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Sou: Diners que reps per fer una feina. (Fuente: Página 11, Sección: Posa’t a prova)"
+    },
+    {
+      "question": "Com es defineix una persona 'puntual'?",
+      "options": [
+        "Persona que té molta experiència.",
+        "Persona que treballa en equip.",
+        "Persona que arriba sempre a l’hora.",
+        "Persona que té disponibilitat immediata."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Puntual: Persona que arriba sempre a l’hora. (Fuente: Página 11, Sección: Posa’t a prova)"
+    },
+    {
+      "question": "Quin departament s'encarrega de la selecció de personal?",
+      "options": [
+        "Departament de comptabilitat.",
+        "Departament de recursos humans.",
+        "Departament de logística.",
+        "Departament de vendes."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Dins del lèxic general de l'entrevista apareix: departament de recursos humans. (Fuente: Página 9, Sección: Lèxic – L’entrevista de feina)"
+    },
+    {
+      "question": "Quina d'aquestes és una habilitat o qualitat personal segons el text?",
+      "options": [
+        "Capacitat de treball en equip.",
+        "Jornada completa.",
+        "Contracte temporal.",
+        "Torn de nit."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Dins d'habilitats i qualitats personals s'inclou: capacitat de treball en equip. (Fuente: Página 10, Sección: Habilitats i qualitats personals)"
+    },
+    {
+      "question": "Quin terme s'utilitza per a una incorporació que ha de ser al moment?",
+      "options": [
+        "Disponibilitat horària.",
+        "Mobilitat geogràfica.",
+        "Incorporació immediata.",
+        "Contracte indefinit."
+      ],
+      "correctAnswer": 2,
+      "explanation": "S'inclou 'incorporació immediata' dins de les condicions laborals. (Fuente: Página 10, Sección: Condicions laborals)"
+    },
+    {
+      "question": "Quin nom rep la persona que es presenta per a un lloc de treball?",
+      "options": [
+        "Operari.",
+        "Candidat / candidata.",
+        "Administratiu.",
+        "Responsable."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El terme per a la persona en un procés de selecció és candidat / candidata. (Fuente: Página 9, Sección: Lèxic – L’entrevista de feina)"
+    },
+    {
+      "question": "Com es diu 'salario' en català segons el vocabulari del text?",
+      "options": [
+        "Paga.",
+        "Jornal.",
+        "Sou.",
+        "Crèdit."
+      ],
+      "correctAnswer": 2,
+      "explanation": "En l'apartat de condicions laborals i exercicis s'identifica 'sou' com a equivalent de salari. (Fuente: Página 10, Sección: Condicions laborals)"
+    },
+    {
+      "question": "Quina d'aquestes és una professió esmentada en els exemples habituals?",
+      "options": [
+        "Arquitecte.",
+        "Fuster.",
+        "Infermer / infermera.",
+        "Advocat."
+      ],
+      "correctAnswer": 2,
+      "explanation": "L'infermer / infermera apareix a la llista de professions. (Fuente: Página 10, Sección: Professions (exemples habituals))"
+    }
+  ]
+}

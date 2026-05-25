@@ -1,0 +1,335 @@
+{
+  "title": "EXAMEN CATALÀ: ELS ADVERBIS I EL MENJAR",
+  "items": [
+    {
+      "question": "Segons la definició gramatical, què són els adverbis?",
+      "options": [
+        "Paraules variables que substitueixen el nom.",
+        "Paraules invariables que modifiquen un verb, adjectiu o un altre adverbi.",
+        "Paraules que acompanyen el nom per determinar-ne el gènere.",
+        "Conjuncions que serveixen per unir oracions coordinades."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Els adverbis es defineixen com paraules invariables que modifiquen el significat d'un verb, d'un adjectiu o d'un altre adverbi. (Fuente: Página 3, Sección: 1. 1. Què es un adverbi?)"
+    },
+    {
+      "question": "Quina funció solen fer els adverbis quan modifiquen el significat d'un verb?",
+      "options": [
+        "Complement circumstancial.",
+        "Complement directe.",
+        "Atribut.",
+        "Subjecte de l'oració."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Quan els adverbis o les locucions adverbials modifiquen el significat d’un verb solen fer de complement circumstancial. (Fuente: Página 3, Sección: 1. 1. Què es un adverbi?)"
+    },
+    {
+      "question": "On se sol col·locar l'adverbi quan modifica un adjectiu o un altre adverbi?",
+      "options": [
+        "Sempre al final de l'oració.",
+        "Just després de l'adjectiu.",
+        "Generalment va al davant de l'adjectiu o de l'adverbi.",
+        "Entre el subjecte i el verb principal."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Quan un adverbi modifica el significat d’un adjectiu o d’un altre adverbi, generalment va al davant de l’adjectiu o de l’adverbi en qüestió. (Fuente: Página 4, Sección: 1. 1. Què es un adverbi?)"
+    },
+    {
+      "question": "Quina posició solen ocupar els adverbis i locucions de manera respecte al verb?",
+      "options": [
+        "Al principi de la frase.",
+        "Després del verb.",
+        "Abans del verb.",
+        "Entre l'auxiliar i el participi."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Els adverbis i les locucions de manera solen anar després del verb. (Fuente: Página 4, Sección: 1. 1. Què es un adverbi?)"
+    },
+    {
+      "question": "Quina forma prenen els adverbis quan es relacionen amb paraules d'altres categories i es mantenen invariables?",
+      "options": [
+        "Femení plural.",
+        "Masculí plural.",
+        "Femení singular.",
+        "Masculí singular."
+      ],
+      "correctAnswer": 3,
+      "explanation": "En els casos on es relacionen amb altres categories, són invariables i prenen la forma masculina singular. (Fuente: Página 4, Sección: 1. 1. Què es un adverbi?)"
+    },
+    {
+      "question": "Com es forma una locució prepositiva a partir d'un adverbi com 'abans'?",
+      "options": [
+        "Afegint la conjunció 'que'.",
+        "Afegint la preposició 'de'.",
+        "Afegint el sufix '-ment'.",
+        "Canviant la terminació a '-íssim'."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Alguns adverbis poden funcionar com una preposició normalment afegint-hi la preposició de (ex: abans de). (Fuente: Página 4, Sección: 1. 1. Què es un adverbi?)"
+    },
+    {
+      "question": "Què és una locució adverbial?",
+      "options": [
+        "Una sola paraula que acaba en -ment.",
+        "Una combinació de paraules amb un significat unitari.",
+        "Un verb en gerundi que fa d'adverbi.",
+        "Un adjectiu en grau superlatiu."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Les locucions són combinacions de paraules que tenen un significat unitari. (Fuente: Página 4, Sección: 1. 2. Les locucions adverbials)"
+    },
+    {
+      "question": "Com es forma el superlatiu d'un adverbi?",
+      "options": [
+        "Afegint el prefix 'super-'.",
+        "Afegint l'adverbi 'molt' al darrere.",
+        "Afegint el sufix '-íssim'.",
+        "Duplicant l'adverbi."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Per formar el superlatiu, s’afegeix -íssim a l’adverbi. (Fuente: Página 5, Sección: 1. 2. Les locucions adverbials)"
+    },
+    {
+      "question": "A quin grup pertanyen els adverbis 'així', 'bé' i 'malament'?",
+      "options": [
+        "Adverbis de temps.",
+        "Adverbis de lloc.",
+        "Adverbis de mode o manera.",
+        "Adverbis de quantitat."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Així, bé i malament es classifiquen com adverbis de mode o manera. (Fuente: Página 5, Sección: 2. 1. Adverbis i locucions de mode o manera)"
+    },
+    {
+      "question": "L'adverbi 'sovint' es classifica com un adverbi de:",
+      "options": [
+        "Temps.",
+        "Lloc.",
+        "D’ordre.",
+        "Afirmació."
+      ],
+      "correctAnswer": 0,
+      "explanation": "L'adverbi 'sovint' apareix a la llista d'adverbis i locucions adverbials de temps. (Fuente: Página 5, Sección: 2. 2. Adverbis i locucions adverbials de temps)"
+    },
+    {
+      "question": "Quina d'aquestes opcions és una locució adverbial de dubte?",
+      "options": [
+        "De seguida.",
+        "Potser.",
+        "A la millor.",
+        "De debò."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Dins dels adverbis i locucions de dubte s'inclou 'a la millor'. (Fuente: Página 6, Sección: 2. 4. Adverbis i locucions adverbials de dubte)"
+    },
+    {
+      "question": "A quin grup pertany la locució 'per començar'?",
+      "options": [
+        "Temps.",
+        "Lloc.",
+        "Quantitat.",
+        "Ordre."
+      ],
+      "correctAnswer": 3,
+      "explanation": "La locució 'per començar' s'utilitza per precisar l'ordre en què es duu a terme una acció. (Fuente: Página 6, Sección: 2. 5. Adverbis i locucions adverbials d’ordre)"
+    },
+    {
+      "question": "Quin dels següents és un adverbi de quantitat?",
+      "options": [
+        "Gairebé.",
+        "Massa.",
+        "Sempre.",
+        "Probablement."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Massa es classifica dins dels adverbis i locucions adverbials de quantitat. (Fuente: Página 6, Sección: 2. 6. Adverbis i locucions adverbials de quantitat)"
+    },
+    {
+      "question": "Quins adverbis s'utilitzen per limitar l'acció del verb, com ara 'només'?",
+      "options": [
+        "D'exclusió i d’inclusió.",
+        "D’afirmació i negació.",
+        "De dubte.",
+        "De manera."
+      ],
+      "correctAnswer": 0,
+      "explanation": "L'adverbi 'només' pertany al grup d'exclusió i inclusió perquè limita l'acció. (Fuente: Página 6, Sección: 2. 8. Adverbis i locucions adverbials d’exclusió i d’inclusió)"
+    },
+    {
+      "question": "Què caracteritza els adverbis que es refereixen al context?",
+      "options": [
+        "Sempre són invariables en gènere però no en nombre.",
+        "El seu significat depèn del context (com els pronoms).",
+        "Sempre van acompanyats d'un adjectiu.",
+        "Són paraules que no tenen cap funció gramatical."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Tenen un significat que depèn d'aquest context, com ara 'aquí' o 'demà'. (Fuente: Página 7, Sección: 3. 1. En referencia al context)"
+    },
+    {
+      "question": "Quin adverbi demostratiu s'utilitza per a un lloc lluny de qui parla o escolta?",
+      "options": [
+        "Aquí.",
+        "Prop.",
+        "Allà / Allí.",
+        "Dalt."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Els adverbis demostratius que es refereixen a un lloc lluny de qui parla o escolta són 'allà' o 'allí'. (Fuente: Página 7, Sección: 3. 1. En referencia al context)"
+    },
+    {
+      "question": "Quina funció tenen els adverbis interrogatius?",
+      "options": [
+        "Serveixen per fer preguntes i funcionen com un pronom.",
+        "Serveixen per exclamar i quantificar.",
+        "Serveixen per negar una part de l'oració.",
+        "Serveixen per unir dues frases subordinades."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Els adverbis interrogatius es fan servir per fer preguntes i funcionen com un pronom referint-se a un element del context. (Fuente: Página 8, Sección: 3. 2. Interrogatius i exclamatius)"
+    },
+    {
+      "question": "Quin significat té l'adverbi exclamatiu 'que' en frases com 'Que bona és aquesta cervesa!'?",
+      "options": [
+        "Dubte.",
+        "Afirmació.",
+        "Quantitatiu (equivalent a 'molt').",
+        "Temporal."
+      ],
+      "correctAnswer": 2,
+      "explanation": "L’adverbi exclamatiu 'que' té un sentit quantitatiu, equivalent a molt. (Fuente: Página 8, Sección: 3. 2. Interrogatius i exclamatius)"
+    },
+    {
+      "question": "Com es diu l'àpat que es fa entre el dinar i el sopar?",
+      "options": [
+        "Esmorzar.",
+        "Berenar.",
+        "Ressop.",
+        "Dinar."
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'ordre dels àpats inclou l'esmorzar, el dinar, el berenar i el sopar. (Fuente: Página 8, Sección: 4. 1. Àpats del dia)"
+    },
+    {
+      "question": "Quin és l'últim àpat del dia, opcional després del sopar?",
+      "options": [
+        "Berenar.",
+        "Ressop.",
+        "Postres.",
+        "Aperitiu."
+      ],
+      "correctAnswer": 1,
+      "explanation": "La llista d'àpats del dia acaba amb el 'ressop'. (Fuente: Página 8, Sección: 4. 1. Àpats del dia)"
+    },
+    {
+      "question": "Quin d'aquests aliments es classifica com a peix?",
+      "options": [
+        "Vedella.",
+        "Bacallà.",
+        "Xai.",
+        "Porc."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El bacallà s'inclou dins de la categoria de 'Carn i peix'. (Fuente: Página 9, Sección: 4. 2. Aliments)"
+    },
+    {
+      "question": "En quina categoria s'inclouen els cigrons (llegums)?",
+      "options": [
+        "Fruita i verdura.",
+        "Altres aliments.",
+        "Dolços i postres.",
+        "Begudes."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Els llegums es troben a la categoria de 'Altres aliments' juntament amb el pa, arròs i pasta. (Fuente: Página 9, Sección: 4. 2. Aliments)"
+    },
+    {
+      "question": "Quin d'aquests productes és un derivat lacti segons el text?",
+      "options": [
+        "Oli d'oliva.",
+        "Formatge.",
+        "Pastís.",
+        "Ous."
+      ],
+      "correctAnswer": 1,
+      "explanation": "El formatge s'inclou a la llista d'altres aliments al costat de productes com el iogurt o la mantega. (Fuente: Página 9, Sección: 4. 2. Aliments)"
+    },
+    {
+      "question": "Quin verb s'utilitza per a l'acció de cuinar alguna cosa en aigua bullint?",
+      "options": [
+        "Fregir.",
+        "Bullir.",
+        "Rostir.",
+        "Assaonar."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Bullir és una de les accions relacionades amb el menjar. (Fuente: Página 9, Sección: 4. 4. Accions relacionades amb el menjar)"
+    },
+    {
+      "question": "Quina expressió s'utilitza per indicar una sensació desagradable cap a un aliment?",
+      "options": [
+        "M'emprenya.",
+        "Em fa fàstic.",
+        "És insípid.",
+        "No m'agrada gens."
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'expressió 'Em fa fàstic' s'inclou per expressar gustos o preferències negatives. (Fuente: Página 10, Sección: 4. 5. Expressar gustos i preferències)"
+    },
+    {
+      "question": "Si un aliment no té gust de res, diem que:",
+      "options": [
+        "És deliciós.",
+        "És massa salat.",
+        "És insípid.",
+        "És molt bo."
+      ],
+      "correctAnswer": 2,
+      "explanation": "El terme 'insípid' s'utilitza per descriure un aliment sense gust. (Fuente: Página 10, Sección: 4. 5. Expressar gustos i preferències)"
+    },
+    {
+      "question": "Quina acció fem amb un ganivet abans de preparar una amanida?",
+      "options": [
+        "Beure.",
+        "Tallar.",
+        "Tastar.",
+        "Bullir."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Tallar és l'acció necessària per a ingredients com els tomàquets i la ceba en una amanida. (Fuente: Página 10, Sección: 5. Posa’t a prova)"
+    },
+    {
+      "question": "Quin d'aquests adverbis és interrogatiu de temps?",
+      "options": [
+        "Com.",
+        "On.",
+        "Quan.",
+        "Quant."
+      ],
+      "correctAnswer": 2,
+      "explanation": "L'adverbi interrogatiu de temps és 'quan'. (Fuente: Página 8, Sección: 3. 2. Interrogatius i exclamatius)"
+    },
+    {
+      "question": "Quin adverbi de quantitat és interrogatiu?",
+      "options": [
+        "Que.",
+        "Quant.",
+        "Molt.",
+        "Tant."
+      ],
+      "correctAnswer": 1,
+      "explanation": "L'adverbi interrogatiu de quantitat és 'quant'. (Fuente: Página 8, Sección: 3. 2. Interrogatius i exclamatius)"
+    },
+    {
+      "question": "Quina és l'acció de posar sal o espècies al menjar?",
+      "options": [
+        "Preparar.",
+        "Fregir.",
+        "Assaonar.",
+        "Provar."
+      ],
+      "correctAnswer": 2,
+      "explanation": "L'acció d'assaonar es llista com una de les accions relacionades amb el menjar. (Fuente: Página 9, Sección: 4. 4. Accions relacionades amb el menjar)"
+    }
+  ]
+}

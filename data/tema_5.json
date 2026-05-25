@@ -1,0 +1,335 @@
+{
+  "title": "CATALÀ - UNITAT 5: LES PREPOSICIONS I EL PASSAT",
+  "items": [
+    {
+      "question": "¿Cuál es la función principal de las preposiciones según el texto?",
+      "options": [
+        "Son palabras invariables que relacionan un nombre con otro elemento de la oración.",
+        "Son palabras variables que concuerdan en género y número con el sujeto.",
+        "Sustituyen al nombre para evitar repeticiones innecesarias.",
+        "Modifican únicamente al adjetivo para indicar grado."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Las preposiciones se definen como palabras invariables que suelen ir delante de un nombre para relacionarlo con otro elemento. (Fuente: Página 3, Sección: 1. Les preposicions)"
+    },
+    {
+      "question": "¿Cuáles de las siguientes son consideradas preposiciones 'febles'?",
+      "options": [
+        "fins a, des de, a causa de",
+        "a, amb, de, en, per",
+        "durant, contra, cap a",
+        "mentre, llavors, després"
+      ],
+      "correctAnswer": 1,
+      "explanation": "El texto identifica explícitamente a, amb, de, en, per (y la compuesta per a) como preposiciones débiles. (Fuente: Página 4, Sección: 1. 1. Les preposicions febles)"
+    },
+    {
+      "question": "¿En qué caso se produce la contracción entre la preposición y el artículo definido masculino?",
+      "options": [
+        "Cuando el nombre empieza con vocal o hache.",
+        "Cuando el nombre es femenino plural.",
+        "Cuando el nombre empieza con consonante.",
+        "Siempre que la preposición sea 'amb' o 'en'."
+      ],
+      "correctAnswer": 2,
+      "explanation": "La contracción ocurre con el artículo definido masculino cuando el nombre empieza con consonante. (Fuente: Página 4, Sección: 1. 2. Les contraccions de preposicions i article)"
+    },
+    {
+      "question": "¿Cuál es la forma correcta de la contracción 'per + els'?",
+      "options": [
+        "pals",
+        "pels",
+        "per'ls",
+        "pols"
+      ],
+      "correctAnswer": 1,
+      "explanation": "La tabla de contracciones indica que per + els resulta en 'pels'. (Fuente: Página 4, Sección: 1. 2. Les contraccions de preposicions i article)"
+    },
+    {
+      "question": "¿Cuándo se utiliza la preposición 'a' para indicar situación espacial?",
+      "options": [
+        "Delante de nombres sin ningún determinante.",
+        "Delante de nombres con artículo definido o topónimos.",
+        "Delante de nombres con artículos indefinidos únicamente.",
+        "Delante de pronombres posesivos exclusivamente."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Se usa 'a' para situación ante nombres con artículo definido o nombres de poblaciones/países. (Fuente: Página 5, Sección: 1. 3. La preposició a)"
+    },
+    {
+      "question": "Para indicar la hora o partes del día, ¿qué preposición es la adecuada?",
+      "options": [
+        "en",
+        "per",
+        "amb",
+        "a"
+      ],
+      "correctAnswer": 3,
+      "explanation": "La preposición 'a' se usa para circunstancias temporales, especialmente con horas o partes del día. (Fuente: Página 5, Sección: 1. 3. La preposició a)"
+    },
+    {
+      "question": "En la frase 'Va al cinema una vegada a la setmana', ¿por qué otra estructura se puede sustituir 'a la setmana'?",
+      "options": [
+        "en setmana",
+        "per setmana",
+        "amb setmana",
+        "de setmana"
+      ],
+      "correctAnswer": 1,
+      "explanation": "El uso distributivo de 'a' ante artículo coincide con el de 'per' ante nombre sin artículo. (Fuente: Página 5, Sección: 1. 3. La preposició a)"
+    },
+    {
+      "question": "¿Qué preposición se utiliza para introducir el instrumento en una acción (ej. 'retallar ____ unes tisores')?",
+      "options": [
+        "amb",
+        "en",
+        "per",
+        "de"
+      ],
+      "correctAnswer": 0,
+      "explanation": "La preposición 'amb' introduce complementos que indican instrumento. (Fuente: Página 5, Sección: 1. 4. La preposició amb)"
+    },
+    {
+      "question": "Respecto al medio de transporte, ¿qué es correcto según el texto?",
+      "options": [
+        "Solo se puede usar 'en'.",
+        "Solo se puede usar 'amb'.",
+        "Se pueden usar indistintamente 'amb' o 'en'.",
+        "Se debe usar 'per' obligatoriamente."
+      ],
+      "correctAnswer": 2,
+      "explanation": "El uso de 'amb' para transporte coincide con el uso de la preposición 'en'. (Fuente: Página 5, Sección: 1. 4. La preposició amb)"
+    },
+    {
+      "question": "¿Qué preposición introduce el origen, procedencia o nacionalidad con el verbo 'ser'?",
+      "options": [
+        "a",
+        "en",
+        "de",
+        "per"
+      ],
+      "correctAnswer": 2,
+      "explanation": "La preposición 'de' se usa para origen, procedencia o nacionalidad con el verbo ser. (Fuente: Página 6, Sección: 1. 5. La preposició de)"
+    },
+    {
+      "question": "En la expresión 'Un rellotge d'or', ¿qué función cumple la preposición 'de'?",
+      "options": [
+        "Indica posesión.",
+        "Indica materia o componente.",
+        "Indica finalidad.",
+        "Indica punto de partida."
+      ],
+      "correctAnswer": 1,
+      "explanation": "La preposición 'de' introduce el componente, materia o ingrediente. (Fuente: Página 6, Sección: 1. 5. La preposició de)"
+    },
+    {
+      "question": "¿Cómo se indica la finalidad o función de un objeto según el texto?",
+      "options": [
+        "Únicamente con la preposición 'per'.",
+        "Con la preposición 'de' (a veces coincidiendo con 'per a').",
+        "Con la preposición 'en' exclusivamente.",
+        "Usando el infinitivo sin ninguna preposición."
+      ],
+      "correctAnswer": 1,
+      "explanation": "La preposición 'de' puede indicar función o finalidad, coincidiendo a veces con 'per a'. (Fuente: Página 6, Sección: 1. 5. La preposició de)"
+    },
+    {
+      "question": "Si queremos calificar un nombre elidido (ej. 'voldria una camisa blanca i una ____ negra'), ¿qué preposición usamos?",
+      "options": [
+        "de",
+        "a",
+        "en",
+        "per"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Se usa 'de' para introducir un adjetivo que califica un nombre elidido. (Fuente: Página 7, Sección: 1. 5. La preposició de)"
+    },
+    {
+      "question": "¿Qué ocurre con la preposición 'de' ante una palabra que empieza por vocal o hache?",
+      "options": [
+        "Se mantiene igual.",
+        "Se duplica la 'e'.",
+        "Se elide la 'e' y se escribe con apóstrofe.",
+        "Se cambia por la preposición 'd'en'."
+      ],
+      "correctAnswer": 2,
+      "explanation": "La preposición 'de' elide la 'e' y se escribe con apóstrofe ante vocal o hache. (Fuente: Página 7, Sección: 1. 5. La preposició de)"
+    },
+    {
+      "question": "¿Cuándo se utiliza 'en' para indicar situación espacial?",
+      "options": [
+        "Ante nombres con artículo definido.",
+        "Ante nombres de ciudades exclusivamente.",
+        "Ante nombres sin determinante o con artículo indefinido, demostrativo o numeral.",
+        "Ante nombres que indican nacionalidad."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Se usa 'en' para situación espacial ante nombres sin determinante o con indefinidos, demostrativos, numerales, etc. (Fuente: Página 7, Sección: 1. 6. La preposició en)"
+    },
+    {
+      "question": "¿Qué indica la preposición 'en' en la frase 'He pintat tot el pis en quatre hores'?",
+      "options": [
+        "Lugar de origen.",
+        "Período de tiempo en que se realiza una acción.",
+        "Medio de transporte.",
+        "Causa de la acción."
+      ],
+      "correctAnswer": 1,
+      "explanation": "La preposición 'en' indica el periodo de tiempo en el que se lleva a cabo una acción. (Fuente: Página 8, Sección: 1. 6. La preposició en)"
+    },
+    {
+      "question": "¿Qué preposición introduce la causa, especialmente seguida de 'què' en interrogativas?",
+      "options": [
+        "per",
+        "de",
+        "a",
+        "amb"
+      ],
+      "correctAnswer": 0,
+      "explanation": "La preposición 'per' introduce complementos de causa, frecuentemente con el pronombre 'què'. (Fuente: Página 8, Sección: 1. 7. La preposició per)"
+    },
+    {
+      "question": "En la frase 'No m’agrada parlar per telèfon', ¿qué indica la preposición 'per'?",
+      "options": [
+        "Causa",
+        "Duración",
+        "Medio",
+        "Localización aproximada"
+      ],
+      "correctAnswer": 2,
+      "explanation": "La preposición 'per' puede servir para introducir complementos que indican medio. (Fuente: Página 8, Sección: 1. 7. La preposició per)"
+    },
+    {
+      "question": "¿Qué preposición se usa para indicar el lugar por donde se pasa (tránsito)?",
+      "options": [
+        "en",
+        "per",
+        "a",
+        "de"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Se usa 'per' para indicar el lugar por donde se pasa o donde se produce un movimiento. (Fuente: Página 8, Sección: 1. 7. La preposició per)"
+    },
+    {
+      "question": "Para indicar la localización temporal de un hecho en meses o festividades (ej. ____ Nadal), ¿qué preposición se usa?",
+      "options": [
+        "En",
+        "A",
+        "Per",
+        "De"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Se usa 'per' para localización temporal de un hecho, especialmente con meses, fiestas y periodos amplios. (Fuente: Página 8, Sección: 1. 7. La preposició per)"
+    },
+    {
+      "question": "¿Cuál de estos es un marcador temporal para el pasado?",
+      "options": [
+        "Demà matí",
+        "La setmana passada",
+        "Ara mateix",
+        "D'aquí a poc"
+      ],
+      "correctAnswer": 1,
+      "explanation": "'La setmana passada' aparece listado como un marcador temporal para explicar hechos del pasado. (Fuente: Página 9, Sección: 2. 1. 1. Marcadors temporals)"
+    },
+    {
+      "question": "¿Qué tiempo verbal se utiliza para 'Accions puntuals' en el pasado?",
+      "options": [
+        "Present d'indicatiu",
+        "Imperfet",
+        "Passat perifràstic / Perfet",
+        "Futur simple"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Las acciones puntuales se expresan con Perfet, Passat perifràstic o Passat simple. (Fuente: Página 10, Sección: 2. 1. 2. Verbs habituals en passat)"
+    },
+    {
+      "question": "¿Qué tiempo verbal se utiliza para 'Accions habituals' en el pasado?",
+      "options": [
+        "Imperfet",
+        "Perfet de subjuntiu",
+        "Passat perifràstic",
+        "Present"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Las acciones habituales en el pasado se expresan mediante el Imperfet. (Fuente: Página 10, Sección: 2. 1. 2. Verbs habituals en passat)"
+    },
+    {
+      "question": "¿Cuál de los siguientes es un ejemplo de verbo en Imperfet?",
+      "options": [
+        "Vaig veure",
+        "Va passar",
+        "Anava",
+        "Em vaig despertar"
+      ],
+      "correctAnswer": 2,
+      "explanation": "'Anava' se lista como un ejemplo de Imperfet para acciones habituales. (Fuente: Página 10, Sección: 2. 1. 2. Verbs habituals en passat)"
+    },
+    {
+      "question": "¿Qué expresión se utiliza para introducir un hecho repentino?",
+      "options": [
+        "Mentrestant",
+        "Finalment",
+        "Tot d’una / De cop i volta",
+        "En aquell moment"
+      ],
+      "correctAnswer": 2,
+      "explanation": "'Tot d’una' y 'De cop i volta' son expresiones habituales para hechos repentinos. (Fuente: Página 10, Sección: 2. 1. 3. Expressions habituals)"
+    },
+    {
+      "question": "¿Cuál de estas frases expresa una opinión sobre el pasado?",
+      "options": [
+        "Vivia a Girona.",
+        "Em va fer molta il·lusió.",
+        "Vaig anar a Barcelona.",
+        "Dino amb la meva família."
+      ],
+      "correctAnswer": 1,
+      "explanation": "'Em va fer molta il·lusió' es una de las expresiones listadas para dar opiniones sobre el pasado. (Fuente: Página 11, Sección: 2. 1. 4. Opinions sobre el passat)"
+    },
+    {
+      "question": "¿Cuál es la forma del pasado perifrástico para la primera persona del plural del verbo 'decidir'?",
+      "options": [
+        "vam decidir",
+        "va decidir",
+        "decidíem",
+        "decidí"
+      ],
+      "correctAnswer": 0,
+      "explanation": "En los ejemplos de ejercicios se usa la estructura 'ens ho vam passar' / 'vam decidir'. (Fuente: Página 11, Sección: 3. Posa’t a prova)"
+    },
+    {
+      "question": "¿Cuál es la expresión correcta para indicar 'frecuencia' según el texto?",
+      "options": [
+        "Dues vegades a setmana",
+        "Dues vegades per setmana",
+        "Dues vegades en setmana",
+        "Dues vegades amb setmana"
+      ],
+      "correctAnswer": 1,
+      "explanation": "La frecuencia se indica con 'per' seguido de un nombre sin artículo. (Fuente: Página 9, Sección: 1. 7. La preposició per)"
+    },
+    {
+      "question": "¿Cómo se dice 'una máquina de escribir' en catalán respetando el uso de la preposición de finalidad?",
+      "options": [
+        "Una màquina en escriure",
+        "Una màquina a escriure",
+        "Una màquina d’escriure",
+        "Una màquina per escriure"
+      ],
+      "correctAnswer": 2,
+      "explanation": "El texto cita 'Una màquina d’escriure' como ejemplo de función o finalidad con la preposición 'de'. (Fuente: Página 6, Sección: 1. 5. La preposició de)"
+    },
+    {
+      "question": "En la frase 'Viu per aquest carrer', ¿qué indica 'per'?",
+      "options": [
+        "Sustitución",
+        "Localización aproximada",
+        "Causa",
+        "Medio"
+      ],
+      "correctAnswer": 1,
+      "explanation": "La preposición 'per' se usa para la localización aproximada de alguien o algo. (Fuente: Página 8, Sección: 1. 7. La preposició per)"
+    }
+  ]
+}
